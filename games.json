@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-28T03:28:02.984888",
-  "count": 28,
+  "updated_at": "2026-11-29T02:28:04.499122",
+  "count": 33,
   "games": [
     {
       "id": "com.Deliciousgames.TidyPuzzle",
@@ -9,16 +9,22 @@
       "developer": "Delicious Games Co., Ltd."
     },
     {
-      "id": "com.HoYoverse.Planet",
-      "title": "쁘띠플래닛",
-      "url": "https://play.google.com/store/apps/details?id=com.HoYoverse.Planet&hl=ko",
-      "developer": "COGNOSPHERE PTE. LTD."
-    },
-    {
       "id": "com.TeamSparta.DuckBrothers",
       "title": "레전드 오브 덕 브라더스 : 방치형 RPG",
       "url": "https://play.google.com/store/apps/details?id=com.TeamSparta.DuckBrothers&hl=ko",
       "developer": "Teamsparta Inc."
+    },
+    {
+      "id": "com.adhoc.dispatch",
+      "title": "Dispatch",
+      "url": "https://play.google.com/store/apps/details?id=com.adhoc.dispatch&hl=ko",
+      "developer": "AdHoc Studio, Inc."
+    },
+    {
+      "id": "com.arcanumgames.hidden.object.mystery.story",
+      "title": "로스트 스토리: 숨은 그림 찾기",
+      "url": "https://play.google.com/store/apps/details?id=com.arcanumgames.hidden.object.mystery.story&hl=ko",
+      "developer": "ARCANUM GAMES"
     },
     {
       "id": "com.arumgames.spacesg",
@@ -31,6 +37,24 @@
       "title": "마이리틀호텔",
       "url": "https://play.google.com/store/apps/details?id=com.brazle.mylittlehotel&hl=ko",
       "developer": "Brazle"
+    },
+    {
+      "id": "com.breakpointgames.manifesto",
+      "title": "MANIFESTO Capitalism Roguelike",
+      "url": "https://play.google.com/store/apps/details?id=com.breakpointgames.manifesto&hl=ko",
+      "developer": "No More Robots"
+    },
+    {
+      "id": "com.bytro.warhammer40ksupremacy",
+      "title": "Supremacy: Warhammer 40,000",
+      "url": "https://play.google.com/store/apps/details?id=com.bytro.warhammer40ksupremacy&hl=ko",
+      "developer": "Stillfront Supremacy GmbH"
+    },
+    {
+      "id": "com.bywitchlight.themaguscircle",
+      "title": "The Magus Circle",
+      "url": "https://play.google.com/store/apps/details?id=com.bywitchlight.themaguscircle&hl=ko",
+      "developer": "By Witchlight"
     },
     {
       "id": "com.cle.galaxydefense",
@@ -51,18 +75,6 @@
       "developer": "Purplecow games"
     },
     {
-      "id": "com.dwus.gp",
-      "title": "Petal Paws",
-      "url": "https://play.google.com/store/apps/details?id=com.dwus.gp&hl=ko",
-      "developer": "NINE LAKES LIMITED"
-    },
-    {
-      "id": "com.elementagames.silverpalace.google",
-      "title": "실버 팰리스",
-      "url": "https://play.google.com/store/apps/details?id=com.elementagames.silverpalace.google&hl=ko",
-      "developer": "Elementa Games"
-    },
-    {
       "id": "com.hykick.catark",
       "title": "캣아크",
       "url": "https://play.google.com/store/apps/details?id=com.hykick.catark&hl=ko",
@@ -73,6 +85,12 @@
       "title": "뮤에이지: 고양이 타워 디펜스",
       "url": "https://play.google.com/store/apps/details?id=com.hykick.mewage&hl=ko",
       "developer": "HYKICK"
+    },
+    {
+      "id": "com.luckystargame.fs",
+      "title": "Clover Tales: Idle Adventure",
+      "url": "https://play.google.com/store/apps/details?id=com.luckystargame.fs&hl=ko",
+      "developer": "LUCKYSTAR NETWORK LIMITED"
     },
     {
       "id": "com.lunosoft.jewelnights2",
@@ -99,22 +117,22 @@
       "developer": "Neptune Corp."
     },
     {
-      "id": "com.netease.anantana",
-      "title": "무한대",
-      "url": "https://play.google.com/store/apps/details?id=com.netease.anantana&hl=ko",
-      "developer": "Netease Games Global"
-    },
-    {
       "id": "com.openew.monster",
       "title": "괴물은 죽어야 해!",
       "url": "https://play.google.com/store/apps/details?id=com.openew.monster&hl=ko",
       "developer": "Habby"
     },
     {
-      "id": "com.pantheraplay.dicegeon",
-      "title": "Dicegeon: 로그라이크 RPG",
-      "url": "https://play.google.com/store/apps/details?id=com.pantheraplay.dicegeon&hl=ko",
-      "developer": "PANTHERA GLOBAL"
+      "id": "com.pid.diceomancer",
+      "title": "DICEOMANCER",
+      "url": "https://play.google.com/store/apps/details?id=com.pid.diceomancer&hl=ko",
+      "developer": "Plug In Digital"
+    },
+    {
+      "id": "com.pid.fabledom",
+      "title": "Fabledom",
+      "url": "https://play.google.com/store/apps/details?id=com.pid.fabledom&hl=ko",
+      "developer": "Dear Villagers"
     },
     {
       "id": "com.purplecowgames.avatar",
@@ -123,16 +141,22 @@
       "developer": "Purplecow games"
     },
     {
-      "id": "com.ranidagames.basketballslammyteam",
-      "title": "Basketball Slam MyTEAM",
-      "url": "https://play.google.com/store/apps/details?id=com.ranidagames.basketballslammyteam&hl=ko",
-      "developer": "Ranida Games"
+      "id": "com.rawhand.ghostworld",
+      "title": "엑소시스트 키우기 : 고스트 군단 RPG",
+      "url": "https://play.google.com/store/apps/details?id=com.rawhand.ghostworld&hl=ko",
+      "developer": "Rawhand Games"
     },
     {
       "id": "com.rawhand.pixelslash",
       "title": "픽셀슬래쉬 : 끝없는 모험",
       "url": "https://play.google.com/store/apps/details?id=com.rawhand.pixelslash&hl=ko",
       "developer": "METAPLUG Inc."
+    },
+    {
+      "id": "com.sparklingsociety.myanimaltownofflinecity",
+      "title": "My Animal Town: 힐링 라이프 심",
+      "url": "https://play.google.com/store/apps/details?id=com.sparklingsociety.myanimaltownofflinecity&hl=ko",
+      "developer": "Sparkling Society - Build Town City Building Games"
     },
     {
       "id": "com.superbox.aos.clearblocks",
@@ -169,6 +193,12 @@
       "title": "Skyblade: Idle Immortal",
       "url": "https://play.google.com/store/apps/details?id=com.wjcsen.android&hl=ko",
       "developer": "BOLTRAY GAMES"
+    },
+    {
+      "id": "com.xlegion.hkp.gp",
+      "title": "X-Legion",
+      "url": "https://play.google.com/store/apps/details?id=com.xlegion.hkp.gp&hl=ko",
+      "developer": "Happy Play Group"
     }
   ]
 }
