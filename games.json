@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29T02:28:04.499122",
-  "count": 33,
+  "updated_at": "2026-11-30T02:53:03.187907",
+  "count": 32,
   "games": [
     {
       "id": "com.Deliciousgames.TidyPuzzle",
@@ -91,12 +91,6 @@
       "title": "Clover Tales: Idle Adventure",
       "url": "https://play.google.com/store/apps/details?id=com.luckystargame.fs&hl=ko",
       "developer": "LUCKYSTAR NETWORK LIMITED"
-    },
-    {
-      "id": "com.lunosoft.jewelnights2",
-      "title": "1001 쥬얼 나이츠: 매치 퍼즐 시즌 2",
-      "url": "https://play.google.com/store/apps/details?id=com.lunosoft.jewelnights2&hl=ko",
-      "developer": "LUNOSOFT INC"
     },
     {
       "id": "com.mobirix.extfmmr",
