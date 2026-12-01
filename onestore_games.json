@@ -1,7 +1,13 @@
 {
-  "updated_at": "2026-11-30T02:53:03.188777",
+  "updated_at": "2026-12-01T10:08:13.132674",
   "count": 28,
   "games": [
+    {
+      "id": "0001013462",
+      "title": "여왕님은 귀찮아: 방치형 키우기",
+      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001013462",
+      "developer": "302GAMES"
+    },
     {
       "id": "0001007354",
       "title": "마스터탱커 AFK",
@@ -15,28 +21,22 @@
       "developer": "GoldFlowGames"
     },
     {
-      "id": "0001012767",
-      "title": "불멸전선: 끝나지 않은 전쟁",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001012767",
-      "developer": "위니시스템즈"
-    },
-    {
       "id": "0001011664",
       "title": "냐옹한 해적들",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001011664",
       "developer": "YQGAMES"
     },
     {
-      "id": "0001012107",
-      "title": "삼국지:천하무쌍",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001012107",
-      "developer": "GoldFlowGames"
-    },
-    {
       "id": "0001007177",
       "title": "은밀한 0교시",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001007177",
       "developer": "K8GAMES"
+    },
+    {
+      "id": "0001012107",
+      "title": "삼국지:천하무쌍",
+      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001012107",
+      "developer": "GoldFlowGames"
     },
     {
       "id": "0001012251",
@@ -93,15 +93,15 @@
       "developer": "K8GAMES"
     },
     {
-      "id": "0001010482",
-      "title": "라스트 아크: S",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001010482",
-      "developer": "GM 게임"
-    },
-    {
       "id": "0001010559",
       "title": "스틱맨: 선 넘네",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001010559",
+      "developer": "GM 게임"
+    },
+    {
+      "id": "0001010482",
+      "title": "라스트 아크: S",
+      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001010482",
       "developer": "GM 게임"
     },
     {
@@ -135,10 +135,14 @@
       "developer": "Rawhand Games"
     },
     {
+      "id": "0001012767",
+      "title": "불멸전선: 끝나지 않은 전쟁",
+      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001012767"
+    },
+    {
       "id": "0001011990",
       "title": "잔불의 기사 키우기: 방치형 RPG",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001011990",
-      "developer": "Blackhammer"
+      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001011990"
     },
     {
       "id": "0001012533",
@@ -159,11 +163,6 @@
       "id": "0001007763",
       "title": "삼국지 전기판",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001007763"
-    },
-    {
-      "id": "0001008083",
-      "title": "귀혼키우기",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001008083"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30T02:53:03.188377",
-  "count": 9,
+  "updated_at": "2026-12-01T10:08:13.132061",
+  "count": 8,
   "games": [
     {
       "id": "1006",
@@ -35,14 +35,6 @@
       "developer": "NC"
     },
     {
-      "id": "1004",
-      "title": "일랜시아 모바일",
-      "url": "https://pick.inven.co.kr/campaign/1004/elanciamobile",
-      "release_date": "12월 1일 출시 예정",
-      "reward": "[2000이니, 100베니]꽃무늬 의상 세트 포함 3종의 보상 지급",
-      "developer": "게임듀오"
-    },
-    {
       "id": "999",
       "title": "다크에덴R",
       "url": "https://pick.inven.co.kr/campaign/999/DarkdednR",
@@ -62,7 +54,7 @@
       "id": "1001",
       "title": "천상비M2",
       "url": "https://pick.inven.co.kr/campaign/1001/cheonsangbim2",
-      "release_date": "출시 미정",
+      "release_date": "12월 8일 출시 예정",
       "reward": "[1000이니, 50베니]인벤 포인트 지급",
       "developer": "세시소프트"
     },

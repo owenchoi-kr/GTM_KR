@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T02:53:03.187907",
+  "updated_at": "2026-12-01T10:08:13.131305",
   "count": 32,
   "games": [
     {
@@ -67,12 +67,6 @@
       "title": "샵 히어로즈: 아이들 슬롯",
       "url": "https://play.google.com/store/apps/details?id=com.cloudcade.shopheroesidle&hl=ko",
       "developer": "Cloudcade Holdings, Inc."
-    },
-    {
-      "id": "com.cookapps.roaddefense",
-      "title": "매드덕스: 로그라이크 디펜스",
-      "url": "https://play.google.com/store/apps/details?id=com.cookapps.roaddefense&hl=ko",
-      "developer": "Purplecow games"
     },
     {
       "id": "com.hykick.catark",
@@ -145,6 +139,12 @@
       "title": "픽셀슬래쉬 : 끝없는 모험",
       "url": "https://play.google.com/store/apps/details?id=com.rawhand.pixelslash&hl=ko",
       "developer": "METAPLUG Inc."
+    },
+    {
+      "id": "com.slugdisco.pathogenic",
+      "title": "Pathogenic",
+      "url": "https://play.google.com/store/apps/details?id=com.slugdisco.pathogenic&hl=ko",
+      "developer": "Slug Disco"
     },
     {
       "id": "com.sparklingsociety.myanimaltownofflinecity",
