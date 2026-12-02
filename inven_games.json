@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T10:08:13.132061",
-  "count": 8,
+  "updated_at": "2026-12-02T16:57:50.385205",
+  "count": 7,
   "games": [
     {
       "id": "1006",
@@ -25,14 +25,6 @@
       "release_date": "출시 미정",
       "reward": "[2000이니, 100베니]사전예약 보상 업데이트 예정",
       "developer": "주식회사 엔드나인게임즈"
-    },
-    {
-      "id": "1003",
-      "title": "리니지M",
-      "url": "https://pick.inven.co.kr/campaign/1003/UNBREAKABLE",
-      "release_date": "12월 2일 출시 예정",
-      "reward": "[2000이니, 100베니]공식 홈페이지를 참고하세요",
-      "developer": "NC"
     },
     {
       "id": "999",
@@ -60,7 +52,7 @@
     },
     {
       "id": "1009",
-      "title": "프리즈본 : 얼음땡키우기",
+      "title": "프리즈본 키우기 : 방치형 얼음땡 RPG",
       "url": "https://pick.inven.co.kr/campaign/1009/freezeborne",
       "release_date": "12월 16일 출시 예정",
       "reward": "[1000이니]한화 약 30만원 상당의 보상 지급",

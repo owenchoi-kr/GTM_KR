@@ -1,14 +1,7 @@
 {
-  "updated_at": "2026-12-01T10:08:13.133227",
-  "count": 18,
+  "updated_at": "2026-12-02T16:57:50.386189",
+  "count": 19,
   "games": [
-    {
-      "id": "GM_NCR_025719",
-      "title": "삼국지 전기판",
-      "url": "https://game.naver.com/THREE_KINGDOMS_SENKIBAN",
-      "release_date": "2026-11-03 ~ 2026-12-01 사전예약",
-      "platform": "Android,iOS,OneStore"
-    },
     {
       "id": "GM_NCR_025607",
       "title": "아르케인 온라인",
@@ -38,6 +31,13 @@
       "platform": "Android,iOS"
     },
     {
+      "id": "GM_NCR_025761",
+      "title": "삼국의 노예들",
+      "url": "https://game.naver.com/3kingdomsslaves",
+      "release_date": "2026-12-01 ~  사전예약",
+      "platform": "Android,OneStore"
+    },
+    {
       "id": "GM_NCR_025395",
       "title": "이 용병단 머지: 디펜스",
       "url": "https://game.naver.com/YBD_Merge",
@@ -46,7 +46,7 @@
     },
     {
       "id": "GM_NCR_025863",
-      "title": "프리즈본 : 얼음땡 키우기",
+      "title": "프리즈본 키우기 : 방치형 얼음땡 RPG",
       "url": "https://game.naver.com/freezeborne",
       "release_date": "2026-11-12 ~ 2026-12-16 사전예약",
       "platform": "Android,iOS"
@@ -78,6 +78,13 @@
       "url": "https://game.naver.com/INFINITE_Awakening",
       "release_date": "2026-10-16 ~  사전예약",
       "platform": "Android,iOS,OneStore,PC"
+    },
+    {
+      "id": "GM_NCR_024857",
+      "title": "드로이얀M",
+      "url": "https://game.naver.com/DroiyanM",
+      "release_date": "2026-12-01 ~  사전예약",
+      "platform": "Android,iOS,OneStore"
     },
     {
       "id": "GM_NCR_019939",

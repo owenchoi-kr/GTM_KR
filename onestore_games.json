@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-01T10:08:13.132674",
+  "updated_at": "2026-12-02T16:57:50.385731",
   "count": 28,
   "games": [
     {
-      "id": "0001013462",
-      "title": "여왕님은 귀찮아: 방치형 키우기",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001013462",
-      "developer": "302GAMES"
+      "id": "0001006296",
+      "title": "삼국의 노예들",
+      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001006296",
+      "developer": "SUPERNEWT"
     },
     {
       "id": "0001007354",
@@ -27,16 +27,16 @@
       "developer": "YQGAMES"
     },
     {
-      "id": "0001007177",
-      "title": "은밀한 0교시",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001007177",
-      "developer": "K8GAMES"
-    },
-    {
       "id": "0001012107",
       "title": "삼국지:천하무쌍",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001012107",
       "developer": "GoldFlowGames"
+    },
+    {
+      "id": "0001007177",
+      "title": "은밀한 0교시",
+      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001007177",
+      "developer": "K8GAMES"
     },
     {
       "id": "0001012251",
@@ -93,12 +93,6 @@
       "developer": "K8GAMES"
     },
     {
-      "id": "0001010559",
-      "title": "스틱맨: 선 넘네",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001010559",
-      "developer": "GM 게임"
-    },
-    {
       "id": "0001010482",
       "title": "라스트 아크: S",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001010482",
@@ -135,6 +129,11 @@
       "developer": "Rawhand Games"
     },
     {
+      "id": "0001013462",
+      "title": "여왕님은 귀찮아: 방치형 키우기",
+      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001013462"
+    },
+    {
       "id": "0001012767",
       "title": "불멸전선: 끝나지 않은 전쟁",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001012767"
@@ -155,9 +154,9 @@
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001010800"
     },
     {
-      "id": "0001010996",
-      "title": "D-ARK(디아크)",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001010996"
+      "id": "0001010559",
+      "title": "스틱맨: 선 넘네",
+      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001010559"
     },
     {
       "id": "0001007763",

@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T10:08:13.131305",
-  "count": 32,
+  "updated_at": "2026-12-02T16:57:50.384585",
+  "count": 31,
   "games": [
     {
       "id": "com.Deliciousgames.TidyPuzzle",
@@ -79,12 +79,6 @@
       "title": "뮤에이지: 고양이 타워 디펜스",
       "url": "https://play.google.com/store/apps/details?id=com.hykick.mewage&hl=ko",
       "developer": "HYKICK"
-    },
-    {
-      "id": "com.luckystargame.fs",
-      "title": "Clover Tales: Idle Adventure",
-      "url": "https://play.google.com/store/apps/details?id=com.luckystargame.fs&hl=ko",
-      "developer": "LUCKYSTAR NETWORK LIMITED"
     },
     {
       "id": "com.mobirix.extfmmr",
