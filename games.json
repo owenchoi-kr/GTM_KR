@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T16:57:50.384585",
+  "updated_at": "2026-12-03T21:07:33.937390",
   "count": 31,
   "games": [
     {
@@ -13,12 +13,6 @@
       "title": "레전드 오브 덕 브라더스 : 방치형 RPG",
       "url": "https://play.google.com/store/apps/details?id=com.TeamSparta.DuckBrothers&hl=ko",
       "developer": "Teamsparta Inc."
-    },
-    {
-      "id": "com.adhoc.dispatch",
-      "title": "Dispatch",
-      "url": "https://play.google.com/store/apps/details?id=com.adhoc.dispatch&hl=ko",
-      "developer": "AdHoc Studio, Inc."
     },
     {
       "id": "com.arcanumgames.hidden.object.mystery.story",
@@ -115,6 +109,12 @@
       "title": "Fabledom",
       "url": "https://play.google.com/store/apps/details?id=com.pid.fabledom&hl=ko",
       "developer": "Dear Villagers"
+    },
+    {
+      "id": "com.pid.tinylands",
+      "title": "Tiny Lands Deluxe Edition",
+      "url": "https://play.google.com/store/apps/details?id=com.pid.tinylands&hl=ko",
+      "developer": "Plug In Digital"
     },
     {
       "id": "com.purplecowgames.avatar",

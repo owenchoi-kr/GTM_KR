@@ -1,7 +1,17 @@
 {
-  "updated_at": "2026-12-02T16:57:50.385505",
-  "count": 1,
+  "updated_at": "2026-12-03T21:07:33.938331",
+  "count": 3,
   "games": [
+    {
+      "id": "yKOBGf",
+      "title": "로스트 소드",
+      "url": "https://game.kakao.com/ar/yKOBGf?rtc=atb_K-GAM02X0111"
+    },
+    {
+      "id": "5quUCu",
+      "title": "마비노기 모바일",
+      "url": "https://game.kakao.com/ar/5quUCu?rtc=atb_K-GAM02X0111"
+    },
     {
       "id": "nc0f1n",
       "title": "다크에덴R",
