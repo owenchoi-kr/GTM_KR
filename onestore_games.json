@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T21:07:33.938534",
+  "updated_at": "2026-12-04T10:46:25.492678",
   "count": 28,
   "games": [
     {
@@ -33,16 +33,16 @@
       "developer": "YQGAMES"
     },
     {
-      "id": "0001007177",
-      "title": "은밀한 0교시",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001007177",
-      "developer": "K8GAMES"
-    },
-    {
       "id": "0001012107",
       "title": "삼국지:천하무쌍",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001012107",
       "developer": "GoldFlowGames"
+    },
+    {
+      "id": "0001007177",
+      "title": "은밀한 0교시",
+      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001007177",
+      "developer": "K8GAMES"
     },
     {
       "id": "0001012251",

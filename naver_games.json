@@ -1,14 +1,7 @@
 {
-  "updated_at": "2026-12-03T21:07:33.938877",
+  "updated_at": "2026-12-04T10:46:25.492976",
   "count": 21,
   "games": [
-    {
-      "id": "GM_NCR_025607",
-      "title": "아르케인 온라인",
-      "url": "https://game.naver.com/Arcaine",
-      "release_date": "2026-11-15 ~ 2026-12-03 사전예약",
-      "platform": "Android,iOS,PC"
-    },
     {
       "id": "GM_NCR_025939",
       "title": "태어나니 슬라임",
@@ -31,6 +24,20 @@
       "platform": "Android,iOS"
     },
     {
+      "id": "GM_NCR_025808",
+      "title": "OMG: 여신키우기",
+      "url": "https://game.naver.com/OMG_Goddess",
+      "release_date": "2026-12-03 ~  사전예약",
+      "platform": "Android,OneStore"
+    },
+    {
+      "id": "GM_NCR_025395",
+      "title": "이 용병단 머지: 디펜스",
+      "url": "https://game.naver.com/YBD_Merge",
+      "release_date": "2026-11-02 ~  사전예약",
+      "platform": "Android,iOS,OneStore"
+    },
+    {
       "id": "GM_NCR_026198",
       "title": "다함께 돔황챠",
       "url": "https://game.naver.com/Ice_Run",
@@ -43,13 +50,6 @@
       "url": "https://game.naver.com/3kingdomsslaves",
       "release_date": "2026-12-01 ~  사전예약",
       "platform": "Android,OneStore,iOS"
-    },
-    {
-      "id": "GM_NCR_025395",
-      "title": "이 용병단 머지: 디펜스",
-      "url": "https://game.naver.com/YBD_Merge",
-      "release_date": "2026-11-02 ~  사전예약",
-      "platform": "Android,iOS,OneStore"
     },
     {
       "id": "GM_NCR_025863",

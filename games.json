@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-03T21:07:33.937390",
-  "count": 31,
+  "updated_at": "2026-12-04T10:46:25.491657",
+  "count": 32,
   "games": [
     {
       "id": "com.Deliciousgames.TidyPuzzle",
@@ -10,7 +10,7 @@
     },
     {
       "id": "com.TeamSparta.DuckBrothers",
-      "title": "레전드 오브 덕 브라더스 : 방치형 RPG",
+      "title": "파오리 키우기 : 듀오 방치형 RPG",
       "url": "https://play.google.com/store/apps/details?id=com.TeamSparta.DuckBrothers&hl=ko",
       "developer": "Teamsparta Inc."
     },
@@ -97,6 +97,12 @@
       "title": "괴물은 죽어야 해!",
       "url": "https://play.google.com/store/apps/details?id=com.openew.monster&hl=ko",
       "developer": "Habby"
+    },
+    {
+      "id": "com.orienjoy.bumpsquad.gp",
+      "title": "Bump Squad",
+      "url": "https://play.google.com/store/apps/details?id=com.orienjoy.bumpsquad.gp&hl=ko",
+      "developer": "Orienjoy International Company Limited"
     },
     {
       "id": "com.pid.diceomancer",
