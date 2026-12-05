@@ -1,14 +1,7 @@
 {
-  "updated_at": "2026-12-04T10:46:25.492976",
-  "count": 21,
+  "updated_at": "2026-12-05T03:01:06.398217",
+  "count": 20,
   "games": [
-    {
-      "id": "GM_NCR_025939",
-      "title": "태어나니 슬라임",
-      "url": "https://game.naver.com/From_Slime",
-      "release_date": "2026-11-17 ~  사전예약",
-      "platform": "Android"
-    },
     {
       "id": "GM_NCR_026009",
       "title": "꼬마도깨비키우기",

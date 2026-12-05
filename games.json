@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T10:46:25.491657",
+  "updated_at": "2026-12-05T03:01:06.396900",
   "count": 32,
   "games": [
     {
@@ -9,10 +9,10 @@
       "developer": "Delicious Games Co., Ltd."
     },
     {
-      "id": "com.TeamSparta.DuckBrothers",
-      "title": "파오리 키우기 : 듀오 방치형 RPG",
-      "url": "https://play.google.com/store/apps/details?id=com.TeamSparta.DuckBrothers&hl=ko",
-      "developer": "Teamsparta Inc."
+      "id": "com.adhoc.dispatch",
+      "title": "Dispatch",
+      "url": "https://play.google.com/store/apps/details?id=com.adhoc.dispatch&hl=ko",
+      "developer": "AdHoc Studio, Inc."
     },
     {
       "id": "com.arcanumgames.hidden.object.mystery.story",
@@ -31,12 +31,6 @@
       "title": "마이리틀호텔",
       "url": "https://play.google.com/store/apps/details?id=com.brazle.mylittlehotel&hl=ko",
       "developer": "Brazle"
-    },
-    {
-      "id": "com.breakpointgames.manifesto",
-      "title": "MANIFESTO Capitalism Roguelike",
-      "url": "https://play.google.com/store/apps/details?id=com.breakpointgames.manifesto&hl=ko",
-      "developer": "No More Robots"
     },
     {
       "id": "com.bytro.warhammer40ksupremacy",
@@ -73,6 +67,12 @@
       "title": "뮤에이지: 고양이 타워 디펜스",
       "url": "https://play.google.com/store/apps/details?id=com.hykick.mewage&hl=ko",
       "developer": "HYKICK"
+    },
+    {
+      "id": "com.mobirix.extfcube",
+      "title": "우주대전쟁 : 로그라이크 디펜스",
+      "url": "https://play.google.com/store/apps/details?id=com.mobirix.extfcube&hl=ko",
+      "developer": "mobirix"
     },
     {
       "id": "com.mobirix.extfmmr",
