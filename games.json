@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05T03:01:06.396900",
-  "count": 32,
+  "updated_at": "2026-12-06T02:34:54.080417",
+  "count": 31,
   "games": [
     {
       "id": "com.Deliciousgames.TidyPuzzle",
@@ -60,12 +60,6 @@
       "id": "com.hykick.catark",
       "title": "캣아크",
       "url": "https://play.google.com/store/apps/details?id=com.hykick.catark&hl=ko",
-      "developer": "HYKICK"
-    },
-    {
-      "id": "com.hykick.mewage",
-      "title": "뮤에이지: 고양이 타워 디펜스",
-      "url": "https://play.google.com/store/apps/details?id=com.hykick.mewage&hl=ko",
       "developer": "HYKICK"
     },
     {
