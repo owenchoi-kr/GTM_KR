@@ -1,14 +1,7 @@
 {
-  "updated_at": "2026-12-06T02:34:54.081668",
-  "count": 20,
+  "updated_at": "2026-12-07T02:47:45.743484",
+  "count": 19,
   "games": [
-    {
-      "id": "GM_NCR_026009",
-      "title": "꼬마도깨비키우기",
-      "url": "https://game.naver.com/Kkoma_Dokkaebi",
-      "release_date": "2026-11-19 ~ 2026-12-06 사전예약",
-      "platform": "Android,OneStore"
-    },
     {
       "id": "GM_NCR_025633",
       "title": "섹터31",

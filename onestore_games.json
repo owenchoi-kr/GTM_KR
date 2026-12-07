@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06T02:34:54.081331",
-  "count": 28,
+  "updated_at": "2026-12-07T02:47:45.742706",
+  "count": 26,
   "games": [
     {
       "id": "0001008664",
@@ -33,16 +33,16 @@
       "developer": "YQGAMES"
     },
     {
-      "id": "0001012107",
-      "title": "삼국지:천하무쌍",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001012107",
-      "developer": "GoldFlowGames"
-    },
-    {
       "id": "0001007177",
       "title": "은밀한 0교시",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001007177",
       "developer": "K8GAMES"
+    },
+    {
+      "id": "0001012107",
+      "title": "삼국지:천하무쌍",
+      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001012107",
+      "developer": "GoldFlowGames"
     },
     {
       "id": "0001012251",
@@ -79,12 +79,6 @@
       "title": "뉴 어스 : 서바이버",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001011288",
       "developer": "IndieCode"
-    },
-    {
-      "id": "0001010795",
-      "title": "천상비M2",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001010795",
-      "developer": "SESISOFT"
     },
     {
       "id": "0001007868",
@@ -139,14 +133,14 @@
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001012767"
     },
     {
-      "id": "0001011990",
-      "title": "잔불의 기사 키우기: 방치형 RPG",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001011990"
-    },
-    {
       "id": "0001012333",
       "title": "블레이드 오브 카오스: 글로벌",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001012333"
+    },
+    {
+      "id": "0001010795",
+      "title": "천상비M2",
+      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001010795"
     },
     {
       "id": "0001010559",
@@ -157,11 +151,6 @@
       "id": "0001008689",
       "title": "다크에덴R",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001008689"
-    },
-    {
-      "id": "0001007763",
-      "title": "삼국지 전기판",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001007763"
     }
   ]
 }
