@@ -1,12 +1,18 @@
 {
-  "updated_at": "2026-12-07T02:47:45.740837",
-  "count": 30,
+  "updated_at": "2026-12-08T07:14:56.234417",
+  "count": 32,
   "games": [
     {
       "id": "com.Deliciousgames.TidyPuzzle",
       "title": "쓱맞춰 : 사물 브레인 퍼즐",
       "url": "https://play.google.com/store/apps/details?id=com.Deliciousgames.TidyPuzzle&hl=ko",
       "developer": "Delicious Games Co., Ltd."
+    },
+    {
+      "id": "com.adhoc.dispatch",
+      "title": "Dispatch",
+      "url": "https://play.google.com/store/apps/details?id=com.adhoc.dispatch&hl=ko",
+      "developer": "AdHoc Studio, Inc."
     },
     {
       "id": "com.arcanumgames.hidden.object.mystery.story",
@@ -49,6 +55,12 @@
       "title": "샵 히어로즈: 아이들 슬롯",
       "url": "https://play.google.com/store/apps/details?id=com.cloudcade.shopheroesidle&hl=ko",
       "developer": "Cloudcade Holdings, Inc."
+    },
+    {
+      "id": "com.com2usholdings.monwarrotl.android.google.global.normal",
+      "title": "몬스터워로드: Return of the Legend",
+      "url": "https://play.google.com/store/apps/details?id=com.com2usholdings.monwarrotl.android.google.global.normal&hl=ko",
+      "developer": "Com2uS Holdings"
     },
     {
       "id": "com.hykick.catark",

@@ -1,15 +1,7 @@
 {
-  "updated_at": "2026-12-07T02:47:45.741602",
-  "count": 7,
+  "updated_at": "2026-12-08T07:14:56.234996",
+  "count": 4,
   "games": [
-    {
-      "id": "1006",
-      "title": "삼국지:천하무쌍",
-      "url": "https://pick.inven.co.kr/campaign/1006/peerless3k",
-      "release_date": "출시 미정",
-      "reward": "[2000이니, 100베니]10만원 가량의 상품 증정!",
-      "developer": "주식회사 골드플로우게임즈"
-    },
     {
       "id": "1007",
       "title": "Max Classic",
@@ -33,22 +25,6 @@
       "release_date": "12월 10일 출시 예정",
       "reward": "[2000이니, 100베니]10만 골드 포함 3종의 보상 지급",
       "developer": "플레이웍스 주식회사"
-    },
-    {
-      "id": "1005",
-      "title": "스페셜포스2 S.K.I.L.L.",
-      "url": "https://pick.inven.co.kr/campaign/1005/SpecialForce2",
-      "release_date": "출시 미정",
-      "reward": "[1000이니, 50베니]사전 예약 한정판 무기 및 코스튬 패키지",
-      "developer": "파파야 플레이"
-    },
-    {
-      "id": "1001",
-      "title": "천상비M2",
-      "url": "https://pick.inven.co.kr/campaign/1001/cheonsangbim2",
-      "release_date": "12월 8일 출시 예정",
-      "reward": "[1000이니, 50베니]인벤 포인트 지급",
-      "developer": "세시소프트"
     },
     {
       "id": "1009",
