@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T07:14:56.234417",
-  "count": 32,
+  "updated_at": "2026-12-09T06:01:48.373976",
+  "count": 30,
   "games": [
     {
       "id": "com.Deliciousgames.TidyPuzzle",
@@ -87,12 +87,6 @@
       "developer": "Mafgames"
     },
     {
-      "id": "com.neptune.windtrace",
-      "title": "바람의흔적",
-      "url": "https://play.google.com/store/apps/details?id=com.neptune.windtrace&hl=ko",
-      "developer": "Neptune Corp."
-    },
-    {
       "id": "com.openew.monster",
       "title": "괴물은 죽어야 해!",
       "url": "https://play.google.com/store/apps/details?id=com.openew.monster&hl=ko",
@@ -133,12 +127,6 @@
       "title": "엑소시스트 키우기 : 고스트 군단 RPG",
       "url": "https://play.google.com/store/apps/details?id=com.rawhand.ghostworld&hl=ko",
       "developer": "Rawhand Games"
-    },
-    {
-      "id": "com.rawhand.pixelslash",
-      "title": "픽셀슬래쉬 : 끝없는 모험",
-      "url": "https://play.google.com/store/apps/details?id=com.rawhand.pixelslash&hl=ko",
-      "developer": "METAPLUG Inc."
     },
     {
       "id": "com.slugdisco.pathogenic",

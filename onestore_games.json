@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T07:14:56.235505",
-  "count": 28,
+  "updated_at": "2026-12-09T06:01:48.374964",
+  "count": 29,
   "games": [
     {
       "id": "0001009650",
@@ -13,6 +13,18 @@
       "title": "네오 가디스：여신의 속삭임",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001010093",
       "developer": "PlayDrive Technology Co., Limited"
+    },
+    {
+      "id": "0001014462",
+      "title": "테일즈 오브 테라",
+      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001014462",
+      "developer": "리다이브"
+    },
+    {
+      "id": "0001013533",
+      "title": "도깨비 소환: 첫눈의 서약",
+      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001013533",
+      "developer": "Sany Game Limited"
     },
     {
       "id": "0001006000",
@@ -105,21 +117,10 @@
       "developer": "DREAM CASTLE LIMITED"
     },
     {
-      "id": "0001011601",
-      "title": "픽셀슬래쉬 : 끝없는 모험",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001011601",
-      "developer": "METAPLUG Inc."
-    },
-    {
       "id": "0001010495",
       "title": "엑소시스트 키우기 : 고스트 군단 RPG",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001010495",
       "developer": "Rawhand Games"
-    },
-    {
-      "id": "0001013462",
-      "title": "여왕님은 귀찮아: 방치형 키우기",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001013462"
     },
     {
       "id": "0001007354",
@@ -157,6 +158,11 @@
       "id": "0001010559",
       "title": "스틱맨: 선 넘네",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001010559"
+    },
+    {
+      "id": "0001011601",
+      "title": "픽셀슬래쉬 : 끝없는 모험",
+      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001011601"
     },
     {
       "id": "0001008689",
