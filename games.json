@@ -1,18 +1,12 @@
 {
-  "updated_at": "2026-12-09T06:01:48.373976",
-  "count": 30,
+  "updated_at": "2026-12-10T09:53:52.740002",
+  "count": 31,
   "games": [
     {
       "id": "com.Deliciousgames.TidyPuzzle",
       "title": "쓱맞춰 : 사물 브레인 퍼즐",
       "url": "https://play.google.com/store/apps/details?id=com.Deliciousgames.TidyPuzzle&hl=ko",
       "developer": "Delicious Games Co., Ltd."
-    },
-    {
-      "id": "com.adhoc.dispatch",
-      "title": "Dispatch",
-      "url": "https://play.google.com/store/apps/details?id=com.adhoc.dispatch&hl=ko",
-      "developer": "AdHoc Studio, Inc."
     },
     {
       "id": "com.arcanumgames.hidden.object.mystery.story",
@@ -63,6 +57,12 @@
       "developer": "Com2uS Holdings"
     },
     {
+      "id": "com.dwus.gp",
+      "title": "Petal Paws",
+      "url": "https://play.google.com/store/apps/details?id=com.dwus.gp&hl=ko",
+      "developer": "NINE LAKES LIMITED"
+    },
+    {
       "id": "com.hykick.catark",
       "title": "캣아크",
       "url": "https://play.google.com/store/apps/details?id=com.hykick.catark&hl=ko",
@@ -85,6 +85,12 @@
       "title": "중년기사 김봉식2: 원조 방치 RPG",
       "url": "https://play.google.com/store/apps/details?id=com.naddic.bongsik2&hl=ko",
       "developer": "Mafgames"
+    },
+    {
+      "id": "com.neptune.windtrace",
+      "title": "바람의흔적",
+      "url": "https://play.google.com/store/apps/details?id=com.neptune.windtrace&hl=ko",
+      "developer": "Neptune Corp."
     },
     {
       "id": "com.openew.monster",
@@ -135,10 +141,10 @@
       "developer": "Slug Disco"
     },
     {
-      "id": "com.sparklingsociety.myanimaltownofflinecity",
-      "title": "My Animal Town: 힐링 라이프 심",
-      "url": "https://play.google.com/store/apps/details?id=com.sparklingsociety.myanimaltownofflinecity&hl=ko",
-      "developer": "Sparkling Society - Build Town City Building Games"
+      "id": "com.smilegate.deadaccount.stove.google",
+      "title": "데드 어카운트 : 두 개의 푸른 불꽃",
+      "url": "https://play.google.com/store/apps/details?id=com.smilegate.deadaccount.stove.google&hl=ko",
+      "developer": "Smilegate, Inc."
     },
     {
       "id": "com.superbox.aos.clearblocks",

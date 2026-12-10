@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09T06:01:48.374780",
-  "count": 4,
+  "updated_at": "2026-12-10T09:53:52.740568",
+  "count": 3,
   "games": [
     {
       "id": "P2UJSy",
@@ -16,11 +16,6 @@
       "id": "5quUCu",
       "title": "마비노기 모바일",
       "url": "https://game.kakao.com/ar/5quUCu?rtc=atb_K-GAM02X0111"
-    },
-    {
-      "id": "nc0f1n",
-      "title": "다크에덴R",
-      "url": "https://game.kakao.com/ar/nc0f1n?rtc=atb_K-GAM02X0111"
     }
   ]
 }
