@@ -1,14 +1,7 @@
 {
-  "updated_at": "2026-12-10T09:53:52.740836",
+  "updated_at": "2026-12-11T11:02:41.151907",
   "count": 21,
   "games": [
-    {
-      "id": "GM_NCR_025808",
-      "title": "OMG: 여신키우기",
-      "url": "https://game.naver.com/OMG_Goddess",
-      "release_date": "2026-12-03 ~  사전예약",
-      "platform": "Android,OneStore"
-    },
     {
       "id": "GM_NCR_025395",
       "title": "이 용병단 머지: 디펜스",
@@ -43,6 +36,13 @@
       "url": "https://game.naver.com/freezeborne",
       "release_date": "2026-11-12 ~ 2026-12-16 사전예약",
       "platform": "Android,iOS"
+    },
+    {
+      "id": "GM_NCR_025808",
+      "title": "OMG: 여신키우기",
+      "url": "https://game.naver.com/OMG_Goddess",
+      "release_date": "2026-12-10 ~ 2026-12-17 사전예약",
+      "platform": "Android,OneStore"
     },
     {
       "id": "GM_NCR_025233",

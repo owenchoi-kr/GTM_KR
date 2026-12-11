@@ -1,12 +1,18 @@
 {
-  "updated_at": "2026-12-10T09:53:52.740640",
-  "count": 27,
+  "updated_at": "2026-12-11T11:02:41.151573",
+  "count": 28,
   "games": [
     {
       "id": "0001009650",
       "title": "네버엔딩 가디언",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001009650",
       "developer": "JWESTERN GAMES (HONG KONG) NETWORK TECHNOLOGY CO.,"
+    },
+    {
+      "id": "0001014185",
+      "title": "행성파괴 냥냐냥: 머지 서바이버",
+      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001014185",
+      "developer": "VEROPLAY LIMITED"
     },
     {
       "id": "0001010093",
@@ -111,16 +117,15 @@
       "developer": "메가몬"
     },
     {
-      "id": "0001008297",
-      "title": "이 용병단 머지: 디펜스",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001008297",
-      "developer": "DREAM CASTLE LIMITED"
-    },
-    {
       "id": "0001010495",
       "title": "엑소시스트 키우기 : 고스트 군단 RPG",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001010495",
       "developer": "Rawhand Games"
+    },
+    {
+      "id": "0001008297",
+      "title": "이 용병단 머지: 디펜스",
+      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001008297"
     },
     {
       "id": "0001010889",
