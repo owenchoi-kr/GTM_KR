@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T11:02:41.151573",
+  "updated_at": "2026-12-12T11:21:19.483200",
   "count": 28,
   "games": [
     {
@@ -123,11 +123,6 @@
       "developer": "Rawhand Games"
     },
     {
-      "id": "0001008297",
-      "title": "이 용병단 머지: 디펜스",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001008297"
-    },
-    {
       "id": "0001010889",
       "title": "무협의 세계",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001010889"
@@ -158,6 +153,11 @@
       "title": "Max classic",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001007868",
       "developer": "K8GAMES"
+    },
+    {
+      "id": "0001008297",
+      "title": "이 용병단 머지: 디펜스",
+      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001008297"
     },
     {
       "id": "0001011601",
