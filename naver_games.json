@@ -1,14 +1,7 @@
 {
-  "updated_at": "2026-12-12T11:21:19.483749",
-  "count": 21,
+  "updated_at": "2026-12-13T09:15:42.957196",
+  "count": 20,
   "games": [
-    {
-      "id": "GM_NCR_025395",
-      "title": "이 용병단 머지: 디펜스",
-      "url": "https://game.naver.com/YBD_Merge",
-      "release_date": "2026-11-02 ~  사전예약",
-      "platform": "Android,iOS,OneStore"
-    },
     {
       "id": "GM_NCR_026198",
       "title": "다함께 돔황챠",

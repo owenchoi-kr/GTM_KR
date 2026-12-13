@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12T11:21:19.481588",
-  "count": 31,
+  "updated_at": "2026-12-13T09:15:42.956010",
+  "count": 33,
   "games": [
     {
       "id": "com.Deliciousgames.TidyPuzzle",
@@ -81,6 +81,12 @@
       "developer": "mobirix"
     },
     {
+      "id": "com.mobirix.extfpts",
+      "title": "해적 트라이픽스 솔리테어",
+      "url": "https://play.google.com/store/apps/details?id=com.mobirix.extfpts&hl=ko",
+      "developer": "mobirix"
+    },
+    {
       "id": "com.naddic.bongsik2",
       "title": "중년기사 김봉식2: 원조 방치 RPG",
       "url": "https://play.google.com/store/apps/details?id=com.naddic.bongsik2&hl=ko",
@@ -145,6 +151,12 @@
       "title": "데드 어카운트 : 두 개의 푸른 불꽃",
       "url": "https://play.google.com/store/apps/details?id=com.smilegate.deadaccount.stove.google&hl=ko",
       "developer": "Smilegate, Inc."
+    },
+    {
+      "id": "com.snapbreak.cauldron",
+      "title": "Cauldron: The Minigame RPG",
+      "url": "https://play.google.com/store/apps/details?id=com.snapbreak.cauldron&hl=ko",
+      "developer": "Snapbreak"
     },
     {
       "id": "com.superbox.aos.clearblocks",
