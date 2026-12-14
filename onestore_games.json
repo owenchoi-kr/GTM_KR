@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-13T09:15:42.956926",
-  "count": 28,
+  "updated_at": "2026-12-14T09:39:19.455496",
+  "count": 27,
   "games": [
     {
       "id": "0001009650",
@@ -49,12 +49,6 @@
       "title": "삼국지 신마전",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001008664",
       "developer": "ASCENDANT TECHNOLOGY HOLDINGS COMPANY LIMITED"
-    },
-    {
-      "id": "0001014015",
-      "title": "다함께 돔황챠",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001014015",
-      "developer": "MainQuest"
     },
     {
       "id": "0001011055",
@@ -123,6 +117,11 @@
       "developer": "Rawhand Games"
     },
     {
+      "id": "0001014015",
+      "title": "다함께 돔황챠",
+      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001014015"
+    },
+    {
       "id": "0001010889",
       "title": "무협의 세계",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001010889"
@@ -142,11 +141,6 @@
       "id": "0001011885",
       "title": "드래곤W: 금기의 마법",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001011885"
-    },
-    {
-      "id": "0001010795",
-      "title": "천상비M2",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001010795"
     },
     {
       "id": "0001007868",

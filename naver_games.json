@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T09:15:42.957196",
+  "updated_at": "2026-12-14T09:39:19.455667",
   "count": 20,
   "games": [
     {
@@ -8,13 +8,6 @@
       "url": "https://game.naver.com/Ice_Run",
       "release_date": "2026-12-02 ~ 2026-12-15 사전예약",
       "platform": "Android,iOS,OneStore"
-    },
-    {
-      "id": "GM_NCR_025761",
-      "title": "삼국의 노예들",
-      "url": "https://game.naver.com/3kingdomsslaves",
-      "release_date": "2026-12-01 ~  사전예약",
-      "platform": "Android,OneStore,iOS"
     },
     {
       "id": "GM_NCR_018496",
@@ -36,6 +29,13 @@
       "url": "https://game.naver.com/OMG_Goddess",
       "release_date": "2026-12-10 ~ 2026-12-17 사전예약",
       "platform": "Android,OneStore"
+    },
+    {
+      "id": "GM_NCR_025761",
+      "title": "삼국의 노예들",
+      "url": "https://game.naver.com/3kingdomsslaves",
+      "release_date": "2026-12-01 ~  사전예약",
+      "platform": "Android,OneStore,iOS"
     },
     {
       "id": "GM_NCR_025233",
