@@ -1,12 +1,24 @@
 {
-  "updated_at": "2026-12-14T09:39:19.455496",
-  "count": 27,
+  "updated_at": "2026-12-15T15:35:45.859103",
+  "count": 26,
   "games": [
     {
       "id": "0001009650",
       "title": "네버엔딩 가디언",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001009650",
       "developer": "JWESTERN GAMES (HONG KONG) NETWORK TECHNOLOGY CO.,"
+    },
+    {
+      "id": "0001014859",
+      "title": "픽셀 듀오 키우기: 방치형 RPG",
+      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001014859",
+      "developer": "PurpleCow Games"
+    },
+    {
+      "id": "0001012859",
+      "title": "다크엠블럼",
+      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001012859",
+      "developer": "스타붐게임즈"
     },
     {
       "id": "0001014185",
@@ -93,22 +105,10 @@
       "developer": "RAYS NETWORK TECHNOLOGY LIMITED"
     },
     {
-      "id": "0001011288",
-      "title": "뉴 어스 : 서바이버",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001011288",
-      "developer": "IndieCode"
-    },
-    {
       "id": "0001010482",
       "title": "라스트 아크: S",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001010482",
       "developer": "GM 게임"
-    },
-    {
-      "id": "0001011466",
-      "title": "빅가이 키우기",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001011466",
-      "developer": "메가몬"
     },
     {
       "id": "0001010495",
@@ -122,31 +122,25 @@
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001014015"
     },
     {
-      "id": "0001010889",
-      "title": "무협의 세계",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001010889"
-    },
-    {
-      "id": "0001011664",
-      "title": "냐옹한 해적들",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001011664",
-      "developer": "YQGAMES"
-    },
-    {
       "id": "0001008575",
       "title": "심쿵！고양이 소녀",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001008575"
     },
     {
-      "id": "0001011885",
-      "title": "드래곤W: 금기의 마법",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001011885"
+      "id": "0001011288",
+      "title": "뉴 어스 : 서바이버",
+      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001011288"
     },
     {
       "id": "0001007868",
       "title": "Max classic",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001007868",
       "developer": "K8GAMES"
+    },
+    {
+      "id": "0001011466",
+      "title": "빅가이 키우기",
+      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001011466"
     },
     {
       "id": "0001008297",

@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14T09:39:19.454922",
-  "count": 33,
+  "updated_at": "2026-12-15T15:35:45.858451",
+  "count": 34,
   "games": [
     {
       "id": "com.Deliciousgames.TidyPuzzle",
@@ -9,16 +9,16 @@
       "developer": "Delicious Games Co., Ltd."
     },
     {
-      "id": "com.arcanumgames.hidden.object.mystery.story",
-      "title": "로스트 스토리: 숨은 그림 찾기",
-      "url": "https://play.google.com/store/apps/details?id=com.arcanumgames.hidden.object.mystery.story&hl=ko",
-      "developer": "ARCANUM GAMES"
-    },
-    {
       "id": "com.arumgames.spacesg",
       "title": "스페이스 삼국지: 타워 디펜스",
       "url": "https://play.google.com/store/apps/details?id=com.arumgames.spacesg&hl=ko",
       "developer": "Arumgames"
+    },
+    {
+      "id": "com.bigcool.survival.zombieshooter",
+      "title": "좀비 슈터: 오프라인 3D 로그라이크 액션",
+      "url": "https://play.google.com/store/apps/details?id=com.bigcool.survival.zombieshooter&hl=ko",
+      "developer": "Bigcool Limited"
     },
     {
       "id": "com.brazle.mylittlehotel",
@@ -39,6 +39,12 @@
       "developer": "By Witchlight"
     },
     {
+      "id": "com.cagen.gp",
+      "title": "Castle Go!",
+      "url": "https://play.google.com/store/apps/details?id=com.cagen.gp&hl=ko",
+      "developer": "ZENGO TECHNOLOGY LIMITED"
+    },
+    {
       "id": "com.cle.galaxydefense",
       "title": "갤럭시 디펜스",
       "url": "https://play.google.com/store/apps/details?id=com.cle.galaxydefense&hl=ko",
@@ -57,16 +63,22 @@
       "developer": "Com2uS Holdings"
     },
     {
-      "id": "com.dwus.gp",
-      "title": "Petal Paws",
-      "url": "https://play.google.com/store/apps/details?id=com.dwus.gp&hl=ko",
-      "developer": "NINE LAKES LIMITED"
+      "id": "com.com2usholdings.rose.android.google.global.normal",
+      "title": "아스발드: 잔영",
+      "url": "https://play.google.com/store/apps/details?id=com.com2usholdings.rose.android.google.global.normal&hl=ko",
+      "developer": "Com2uS Holdings"
     },
     {
       "id": "com.hykick.catark",
       "title": "캣아크",
       "url": "https://play.google.com/store/apps/details?id=com.hykick.catark&hl=ko",
       "developer": "HYKICK"
+    },
+    {
+      "id": "com.lunosoft.kidoku",
+      "title": "키도쿠: 키캡 스도쿠 두뇌 퍼즐",
+      "url": "https://play.google.com/store/apps/details?id=com.lunosoft.kidoku&hl=ko",
+      "developer": "LUNOSOFT INC"
     },
     {
       "id": "com.mobirix.extfcube",
@@ -93,39 +105,27 @@
       "developer": "Mafgames"
     },
     {
+      "id": "com.naddic.missilecat",
+      "title": "미사일 냥: 빵야빵야 스쿼드",
+      "url": "https://play.google.com/store/apps/details?id=com.naddic.missilecat&hl=ko",
+      "developer": "Mafgames"
+    },
+    {
       "id": "com.neptune.windtrace",
       "title": "바람의흔적",
       "url": "https://play.google.com/store/apps/details?id=com.neptune.windtrace&hl=ko",
       "developer": "Neptune Corp."
     },
     {
-      "id": "com.openew.monster",
-      "title": "괴물은 죽어야 해!",
-      "url": "https://play.google.com/store/apps/details?id=com.openew.monster&hl=ko",
-      "developer": "Habby"
-    },
-    {
-      "id": "com.orienjoy.bumpsquad.gp",
-      "title": "Bump Squad",
-      "url": "https://play.google.com/store/apps/details?id=com.orienjoy.bumpsquad.gp&hl=ko",
-      "developer": "Orienjoy International Company Limited"
+      "id": "com.ngu.games.slimedefense",
+      "title": "랜덤 슬라임 디펜스",
+      "url": "https://play.google.com/store/apps/details?id=com.ngu.games.slimedefense&hl=ko",
+      "developer": "NGU Studio"
     },
     {
       "id": "com.pid.diceomancer",
       "title": "DICEOMANCER",
       "url": "https://play.google.com/store/apps/details?id=com.pid.diceomancer&hl=ko",
-      "developer": "Plug In Digital"
-    },
-    {
-      "id": "com.pid.fabledom",
-      "title": "Fabledom",
-      "url": "https://play.google.com/store/apps/details?id=com.pid.fabledom&hl=ko",
-      "developer": "Dear Villagers"
-    },
-    {
-      "id": "com.pid.tinylands",
-      "title": "Tiny Lands Deluxe Edition",
-      "url": "https://play.google.com/store/apps/details?id=com.pid.tinylands&hl=ko",
       "developer": "Plug In Digital"
     },
     {
@@ -135,16 +135,10 @@
       "developer": "Purplecow games"
     },
     {
-      "id": "com.rawhand.ghostworld",
-      "title": "엑소시스트 키우기 : 고스트 군단 RPG",
-      "url": "https://play.google.com/store/apps/details?id=com.rawhand.ghostworld&hl=ko",
-      "developer": "Rawhand Games"
-    },
-    {
-      "id": "com.slugdisco.pathogenic",
-      "title": "Pathogenic",
-      "url": "https://play.google.com/store/apps/details?id=com.slugdisco.pathogenic&hl=ko",
-      "developer": "Slug Disco"
+      "id": "com.ranidagames.basketballslammyteam",
+      "title": "Basketball Slam MyTEAM",
+      "url": "https://play.google.com/store/apps/details?id=com.ranidagames.basketballslammyteam&hl=ko",
+      "developer": "Ranida Games"
     },
     {
       "id": "com.smilegate.deadaccount.stove.google",
@@ -177,6 +171,12 @@
       "developer": "SUPERBOX Inc"
     },
     {
+      "id": "com.tinybuild.restory",
+      "title": "ReStory: Chill Repair Shop",
+      "url": "https://play.google.com/store/apps/details?id=com.tinybuild.restory&hl=ko",
+      "developer": "tinyBuild"
+    },
+    {
       "id": "com.v2r.JewelPiratesDepths",
       "title": "Jewel Pirate Island",
       "url": "https://play.google.com/store/apps/details?id=com.v2r.JewelPiratesDepths&hl=ko",
@@ -195,10 +195,16 @@
       "developer": "BOLTRAY GAMES"
     },
     {
-      "id": "com.xlegion.hkp.gp",
-      "title": "X-Legion",
-      "url": "https://play.google.com/store/apps/details?id=com.xlegion.hkp.gp&hl=ko",
-      "developer": "Happy Play Group"
+      "id": "com.wk.dfs",
+      "title": "디펜스 서비스",
+      "url": "https://play.google.com/store/apps/details?id=com.wk.dfs&hl=ko",
+      "developer": "WK Company"
+    },
+    {
+      "id": "com.wk.mergeshot",
+      "title": "Paradise Bar: Merge Shot",
+      "url": "https://play.google.com/store/apps/details?id=com.wk.mergeshot&hl=ko",
+      "developer": "WK Company"
     }
   ]
 }
