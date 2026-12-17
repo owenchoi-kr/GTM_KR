@@ -1,34 +1,13 @@
 {
-  "updated_at": "2026-12-16T09:36:20.768566",
-  "count": 21,
+  "updated_at": "2026-12-17T01:54:21.452738",
+  "count": 22,
   "games": [
-    {
-      "id": "GM_NCR_018496",
-      "title": "세가 풋볼 클럽 챔피언스 2027",
-      "url": "https://game.naver.com/segafcc_kr",
-      "release_date": "2026-12-09 ~ 2026-12-16 사전예약",
-      "platform": "Android,iOS,PC"
-    },
-    {
-      "id": "GM_NCR_025808",
-      "title": "OMG: 여신키우기",
-      "url": "https://game.naver.com/OMG_Goddess",
-      "release_date": "2026-12-10 ~ 2026-12-16 사전예약",
-      "platform": "Android,OneStore"
-    },
     {
       "id": "GM_NCR_025863",
       "title": "프리즈본 키우기 : 방치형 얼음땡 RPG",
       "url": "https://game.naver.com/freezeborne",
-      "release_date": "2026-11-12 ~ 2026-12-17 사전예약",
+      "release_date": "2026-11-12 ~ 2026-12-18 사전예약",
       "platform": "Android,iOS"
-    },
-    {
-      "id": "GM_NCR_025761",
-      "title": "삼국의 노예들",
-      "url": "https://game.naver.com/3kingdomsslaves",
-      "release_date": "2026-12-01 ~  사전예약",
-      "platform": "Android,OneStore,iOS"
     },
     {
       "id": "GM_NCR_025233",
@@ -42,6 +21,13 @@
       "title": "도토리 원정대",
       "url": "https://game.naver.com/Acorn_Expedition",
       "release_date": "2026-11-30 ~ 2026-12-21 사전예약",
+      "platform": "Android,iOS"
+    },
+    {
+      "id": "GM_NCR_026111",
+      "title": "랜덤가든",
+      "url": "https://game.naver.com/randomgarden",
+      "release_date": "2026-12-17 ~ 2026-12-21 사전예약",
       "platform": "Android,iOS"
     },
     {
@@ -66,6 +52,13 @@
       "platform": "Android,iOS,PC"
     },
     {
+      "id": "GM_NCR_025761",
+      "title": "삼국의 노예들",
+      "url": "https://game.naver.com/3kingdomsslaves",
+      "release_date": "2026-12-01 ~  사전예약",
+      "platform": "Android,OneStore,iOS"
+    },
+    {
       "id": "GM_NCR_024008",
       "title": "해골기사님은 지금 이세계 모험 중 SKULL BRAVE",
       "url": "https://game.naver.com/skeleton",
@@ -87,6 +80,13 @@
       "platform": "Android,iOS,OneStore"
     },
     {
+      "id": "GM_NCR_026414",
+      "title": "대장간 키우기 : 대장장이와 용사들",
+      "url": "https://game.naver.com/forge_idle",
+      "release_date": "2026-12-16 ~ 2027-01-11 사전예약",
+      "platform": "Android,iOS"
+    },
+    {
       "id": "GM_NCR_025959",
       "title": "네오 가디스: 여신의 속삭임",
       "url": "https://game.naver.com/Neo_Goddess_Whispers_of_Goddess",
@@ -98,6 +98,13 @@
       "title": "선도M : 선마결전",
       "url": "https://game.naver.com/Seondo_M",
       "release_date": "2026-12-08 ~ 2027-01-15 사전예약",
+      "platform": "Android,iOS,OneStore"
+    },
+    {
+      "id": "GM_NCR_026474",
+      "title": "콩알 원정대",
+      "url": "https://game.naver.com/Bean_Brigade",
+      "release_date": "2026-12-17 ~  사전예약",
       "platform": "Android,iOS,OneStore"
     },
     {

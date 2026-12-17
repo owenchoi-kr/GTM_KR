@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T09:36:20.767161",
-  "count": 38,
+  "updated_at": "2026-12-17T01:54:21.451359",
+  "count": 37,
   "games": [
     {
       "id": "com.Deliciousgames.TidyPuzzle",
@@ -139,12 +139,6 @@
       "title": "랜덤 슬라임 디펜스",
       "url": "https://play.google.com/store/apps/details?id=com.ngu.games.slimedefense&hl=ko",
       "developer": "NGU Studio"
-    },
-    {
-      "id": "com.openew.monster",
-      "title": "괴물은 죽어야 해!",
-      "url": "https://play.google.com/store/apps/details?id=com.openew.monster&hl=ko",
-      "developer": "Habby"
     },
     {
       "id": "com.pantheraplay.dicegeon",

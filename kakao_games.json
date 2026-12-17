@@ -1,16 +1,11 @@
 {
-  "updated_at": "2026-12-16T09:36:20.768036",
-  "count": 2,
+  "updated_at": "2026-12-17T01:54:21.452233",
+  "count": 1,
   "games": [
     {
       "id": "yKOBGf",
       "title": "로스트 소드",
       "url": "https://game.kakao.com/ar/yKOBGf?rtc=atb_K-GAM02X0111"
-    },
-    {
-      "id": "5quUCu",
-      "title": "마비노기 모바일",
-      "url": "https://game.kakao.com/ar/5quUCu?rtc=atb_K-GAM02X0111"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T09:36:20.768256",
-  "count": 25,
+  "updated_at": "2026-12-17T01:54:21.452442",
+  "count": 24,
   "games": [
     {
       "id": "0001014859",
@@ -37,12 +37,6 @@
       "title": "네버엔딩 가디언",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001009650",
       "developer": "JWESTERN GAMES (HONG KONG) NETWORK TECHNOLOGY CO.,"
-    },
-    {
-      "id": "0001013533",
-      "title": "도깨비 소환: 첫눈의 서약",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001013533",
-      "developer": "Sany Game Limited"
     },
     {
       "id": "0001014156",
@@ -105,6 +99,11 @@
       "developer": "Rawhand Games"
     },
     {
+      "id": "0001013533",
+      "title": "도깨비 소환: 첫눈의 서약",
+      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001013533"
+    },
+    {
       "id": "0001006000",
       "title": "언데드 워: 쫄병팡팡",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001006000"
@@ -128,12 +127,6 @@
       "id": "0001011288",
       "title": "뉴 어스 : 서바이버",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001011288"
-    },
-    {
-      "id": "0001007868",
-      "title": "Max classic",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001007868",
-      "developer": "K8GAMES"
     },
     {
       "id": "0001011466",
