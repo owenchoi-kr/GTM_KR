@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-17T01:54:21.452738",
-  "count": 22,
+  "updated_at": "2026-12-18T00:55:41.934871",
+  "count": 23,
   "games": [
     {
       "id": "GM_NCR_025863",
       "title": "프리즈본 키우기 : 방치형 얼음땡 RPG",
       "url": "https://game.naver.com/freezeborne",
-      "release_date": "2026-11-12 ~ 2026-12-18 사전예약",
+      "release_date": "2026-11-12 ~  사전예약",
       "platform": "Android,iOS"
     },
     {
@@ -22,6 +22,13 @@
       "url": "https://game.naver.com/Acorn_Expedition",
       "release_date": "2026-11-30 ~ 2026-12-21 사전예약",
       "platform": "Android,iOS"
+    },
+    {
+      "id": "GM_NCR_026441",
+      "title": "정복자의 탑 : 궁수키우기",
+      "url": "https://game.naver.com/Conquerors_Tower_Archer",
+      "release_date": "2026-12-17 ~ 2026-12-21 사전예약",
+      "platform": "Android"
     },
     {
       "id": "GM_NCR_026111",

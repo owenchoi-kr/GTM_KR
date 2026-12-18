@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T01:54:21.451359",
-  "count": 37,
+  "updated_at": "2026-12-18T00:55:41.933516",
+  "count": 33,
   "games": [
     {
       "id": "com.Deliciousgames.TidyPuzzle",
@@ -9,22 +9,10 @@
       "developer": "Delicious Games Co., Ltd."
     },
     {
-      "id": "com.arumgames.spacesg",
-      "title": "스페이스 삼국지: 타워 디펜스",
-      "url": "https://play.google.com/store/apps/details?id=com.arumgames.spacesg&hl=ko",
-      "developer": "Arumgames"
-    },
-    {
       "id": "com.brazle.mylittlehotel",
       "title": "마이리틀호텔",
       "url": "https://play.google.com/store/apps/details?id=com.brazle.mylittlehotel&hl=ko",
       "developer": "Brazle"
-    },
-    {
-      "id": "com.bytro.warhammer40ksupremacy",
-      "title": "Supremacy: Warhammer 40,000",
-      "url": "https://play.google.com/store/apps/details?id=com.bytro.warhammer40ksupremacy&hl=ko",
-      "developer": "Stillfront Supremacy GmbH"
     },
     {
       "id": "com.bywitchlight.themaguscircle",
@@ -141,12 +129,6 @@
       "developer": "NGU Studio"
     },
     {
-      "id": "com.pantheraplay.dicegeon",
-      "title": "Dicegeon: 로그라이크 RPG",
-      "url": "https://play.google.com/store/apps/details?id=com.pantheraplay.dicegeon&hl=ko",
-      "developer": "PANTHERA GLOBAL"
-    },
-    {
       "id": "com.purplecowgames.avatar",
       "title": "픽셀 듀오 키우기: 방치형 RPG",
       "url": "https://play.google.com/store/apps/details?id=com.purplecowgames.avatar&hl=ko",
@@ -193,12 +175,6 @@
       "title": "라스트 발키리",
       "url": "https://play.google.com/store/apps/details?id=com.wemadeconnect.aos.valkyrie&hl=ko",
       "developer": "nitrox"
-    },
-    {
-      "id": "com.wjcsen.android",
-      "title": "Skyblade: Idle Immortal",
-      "url": "https://play.google.com/store/apps/details?id=com.wjcsen.android&hl=ko",
-      "developer": "BOLTRAY GAMES"
     },
     {
       "id": "com.wk.dfs",

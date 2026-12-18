@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-17T01:54:21.452442",
-  "count": 24,
+  "updated_at": "2026-12-18T00:55:41.934546",
+  "count": 26,
   "games": [
+    {
+      "id": "0001012941",
+      "title": "욕망의 소녀들: REBORN",
+      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001012941",
+      "developer": "Theplayplus"
+    },
+    {
+      "id": "0001015035",
+      "title": "콩알 원정대 : 방치형 RPG",
+      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001015035",
+      "developer": "oddpair"
+    },
     {
       "id": "0001014859",
       "title": "픽셀 듀오 키우기: 방치형 RPG",
@@ -45,34 +57,22 @@
       "developer": "NGU Studio"
     },
     {
-      "id": "0001008664",
-      "title": "삼국지 신마전",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001008664",
-      "developer": "ASCENDANT TECHNOLOGY HOLDINGS COMPANY LIMITED"
-    },
-    {
       "id": "0001006296",
       "title": "삼국의 노예들",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001006296",
       "developer": "SUPERNEWT"
     },
     {
+      "id": "0001013683",
+      "title": "무황: 정통무협방치형RPG",
+      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001013683",
+      "developer": "SPIELL Games"
+    },
+    {
       "id": "0001006560",
       "title": "드로이얀M",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001006560",
       "developer": "VFive Games"
-    },
-    {
-      "id": "0001007177",
-      "title": "은밀한 0교시",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001007177",
-      "developer": "K8GAMES"
-    },
-    {
-      "id": "0001012251",
-      "title": "라스트 세이프 존",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001012251",
-      "developer": "Rakudou Game (HK) Limited"
     },
     {
       "id": "0001010510",
@@ -109,6 +109,11 @@
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001006000"
     },
     {
+      "id": "0001008664",
+      "title": "삼국지 신마전",
+      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001008664"
+    },
+    {
       "id": "0001014015",
       "title": "다함께 돔황챠",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001014015"
@@ -119,9 +124,15 @@
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001011055"
     },
     {
-      "id": "0001008575",
-      "title": "심쿵！고양이 소녀",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001008575"
+      "id": "0001007177",
+      "title": "은밀한 0교시",
+      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001007177"
+    },
+    {
+      "id": "0001012251",
+      "title": "라스트 세이프 존",
+      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001012251",
+      "developer": "Rakudou Game (HK) Limited"
     },
     {
       "id": "0001011288",
