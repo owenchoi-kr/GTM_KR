@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T00:55:41.933516",
-  "count": 33,
+  "updated_at": "2026-12-19T00:50:22.374969",
+  "count": 34,
   "games": [
     {
       "id": "com.Deliciousgames.TidyPuzzle",
@@ -15,10 +15,10 @@
       "developer": "Brazle"
     },
     {
-      "id": "com.bywitchlight.themaguscircle",
-      "title": "The Magus Circle",
-      "url": "https://play.google.com/store/apps/details?id=com.bywitchlight.themaguscircle&hl=ko",
-      "developer": "By Witchlight"
+      "id": "com.bytro.warhammer40ksupremacy",
+      "title": "Supremacy: Warhammer 40,000",
+      "url": "https://play.google.com/store/apps/details?id=com.bytro.warhammer40ksupremacy&hl=ko",
+      "developer": "Stillfront Supremacy GmbH"
     },
     {
       "id": "com.cagen.gp",
@@ -27,16 +27,16 @@
       "developer": "ZENGO TECHNOLOGY LIMITED"
     },
     {
+      "id": "com.cle.catmergetown",
+      "title": "집사야 이게 머지?",
+      "url": "https://play.google.com/store/apps/details?id=com.cle.catmergetown&hl=ko",
+      "developer": "Clegames Inc"
+    },
+    {
       "id": "com.cle.galaxydefense",
       "title": "갤럭시 디펜스",
       "url": "https://play.google.com/store/apps/details?id=com.cle.galaxydefense&hl=ko",
       "developer": "Clegames Inc"
-    },
-    {
-      "id": "com.cloudcade.shopheroesidle",
-      "title": "샵 히어로즈: 아이들 슬롯",
-      "url": "https://play.google.com/store/apps/details?id=com.cloudcade.shopheroesidle&hl=ko",
-      "developer": "Cloudcade Holdings, Inc."
     },
     {
       "id": "com.com2usholdings.monwarrotl.android.google.global.normal",
@@ -67,6 +67,12 @@
       "title": "미사일쏜다냥",
       "url": "https://play.google.com/store/apps/details?id=com.hykick.missilecat&hl=ko",
       "developer": "CATBROS"
+    },
+    {
+      "id": "com.hykick.soularcher",
+      "title": "소울아처",
+      "url": "https://play.google.com/store/apps/details?id=com.hykick.soularcher&hl=ko",
+      "developer": "HYKICK"
     },
     {
       "id": "com.legend.of.destined.dark.myth",

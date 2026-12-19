@@ -1,7 +1,13 @@
 {
-  "updated_at": "2026-12-18T00:55:41.934546",
-  "count": 26,
+  "updated_at": "2026-12-19T00:50:22.377143",
+  "count": 25,
   "games": [
+    {
+      "id": "0001009650",
+      "title": "네버엔딩 가디언",
+      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001009650",
+      "developer": "JWESTERN GAMES (HONG KONG) NETWORK TECHNOLOGY CO.,"
+    },
     {
       "id": "0001012941",
       "title": "욕망의 소녀들: REBORN",
@@ -21,18 +27,6 @@
       "developer": "PurpleCow Games"
     },
     {
-      "id": "0001012859",
-      "title": "다크엠블럼",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001012859",
-      "developer": "스타붐게임즈"
-    },
-    {
-      "id": "0001014185",
-      "title": "행성파괴 냥냐냥: 머지 서바이버",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001014185",
-      "developer": "VEROPLAY LIMITED"
-    },
-    {
       "id": "0001010093",
       "title": "네오 가디스：여신의 속삭임",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001010093",
@@ -43,12 +37,6 @@
       "title": "테일즈 오브 테라",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001014462",
       "developer": "리다이브"
-    },
-    {
-      "id": "0001009650",
-      "title": "네버엔딩 가디언",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001009650",
-      "developer": "JWESTERN GAMES (HONG KONG) NETWORK TECHNOLOGY CO.,"
     },
     {
       "id": "0001014156",
@@ -99,6 +87,17 @@
       "developer": "Rawhand Games"
     },
     {
+      "id": "0001012859",
+      "title": "다크엠블럼",
+      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001012859",
+      "developer": "스타붐게임즈"
+    },
+    {
+      "id": "0001014185",
+      "title": "행성파괴 냥냐냥: 머지 서바이버",
+      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001014185"
+    },
+    {
       "id": "0001013533",
       "title": "도깨비 소환: 첫눈의 서약",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001013533"
@@ -131,8 +130,7 @@
     {
       "id": "0001012251",
       "title": "라스트 세이프 존",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001012251",
-      "developer": "Rakudou Game (HK) Limited"
+      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001012251"
     },
     {
       "id": "0001011288",
@@ -143,11 +141,6 @@
       "id": "0001011466",
       "title": "빅가이 키우기",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001011466"
-    },
-    {
-      "id": "0001008297",
-      "title": "이 용병단 머지: 디펜스",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001008297"
     }
   ]
 }
