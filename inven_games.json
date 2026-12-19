@@ -1,30 +1,5 @@
 {
-  "updated_at": "2026-12-19T00:50:22.376064",
-  "count": 3,
-  "games": [
-    {
-      "id": "1007",
-      "title": "Max Classic",
-      "url": "https://pick.inven.co.kr/campaign/1007/maxclassic",
-      "release_date": "출시 미정",
-      "reward": "[2000이니, 100베니]10만원 가량의 상품 증정!",
-      "developer": "주식회사 K8게임즈"
-    },
-    {
-      "id": "1010",
-      "title": "네버엔딩 가디언",
-      "url": "https://pick.inven.co.kr/campaign/1010/neg",
-      "release_date": "1월 6일 출시 예정",
-      "reward": "[1000이니]소환권 외 2종의 보상 지급",
-      "developer": "제이웨스턴 게임즈"
-    },
-    {
-      "id": "1009",
-      "title": "프리즈본 키우기 : 방치형 얼음땡 RPG",
-      "url": "https://pick.inven.co.kr/campaign/1009/freezeborne",
-      "release_date": "출시 미정",
-      "reward": "[1000이니]한화 약 30만원 상당의 보상 지급",
-      "developer": "EOAG Games"
-    }
-  ]
+  "updated_at": "2026-12-19T23:59:29.489792",
+  "count": 0,
+  "games": []
 }

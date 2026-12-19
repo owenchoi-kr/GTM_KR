@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T00:50:22.377143",
+  "updated_at": "2026-12-19T23:59:29.489920",
   "count": 25,
   "games": [
     {
@@ -25,6 +25,12 @@
       "title": "픽셀 듀오 키우기: 방치형 RPG",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001014859",
       "developer": "PurpleCow Games"
+    },
+    {
+      "id": "0001012859",
+      "title": "다크엠블럼",
+      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001012859",
+      "developer": "스타붐게임즈"
     },
     {
       "id": "0001010093",
@@ -85,12 +91,6 @@
       "title": "엑소시스트 키우기 : 고스트 군단 RPG",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001010495",
       "developer": "Rawhand Games"
-    },
-    {
-      "id": "0001012859",
-      "title": "다크엠블럼",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001012859",
-      "developer": "스타붐게임즈"
     },
     {
       "id": "0001014185",

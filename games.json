@@ -1,12 +1,18 @@
 {
-  "updated_at": "2026-12-19T00:50:22.374969",
-  "count": 34,
+  "updated_at": "2026-12-19T23:59:29.489357",
+  "count": 35,
   "games": [
     {
       "id": "com.Deliciousgames.TidyPuzzle",
       "title": "쓱맞춰 : 사물 브레인 퍼즐",
       "url": "https://play.google.com/store/apps/details?id=com.Deliciousgames.TidyPuzzle&hl=ko",
       "developer": "Delicious Games Co., Ltd."
+    },
+    {
+      "id": "com.TownSoft.LostWorld2",
+      "title": "방치형 RPG LostWorld2",
+      "url": "https://play.google.com/store/apps/details?id=com.TownSoft.LostWorld2&hl=ko",
+      "developer": "TownSoftJP"
     },
     {
       "id": "com.brazle.mylittlehotel",
@@ -19,12 +25,6 @@
       "title": "Supremacy: Warhammer 40,000",
       "url": "https://play.google.com/store/apps/details?id=com.bytro.warhammer40ksupremacy&hl=ko",
       "developer": "Stillfront Supremacy GmbH"
-    },
-    {
-      "id": "com.cagen.gp",
-      "title": "Castle Go!",
-      "url": "https://play.google.com/store/apps/details?id=com.cagen.gp&hl=ko",
-      "developer": "ZENGO TECHNOLOGY LIMITED"
     },
     {
       "id": "com.cle.catmergetown",
@@ -61,12 +61,6 @@
       "title": "캣아크",
       "url": "https://play.google.com/store/apps/details?id=com.hykick.catark&hl=ko",
       "developer": "HYKICK"
-    },
-    {
-      "id": "com.hykick.missilecat",
-      "title": "미사일쏜다냥",
-      "url": "https://play.google.com/store/apps/details?id=com.hykick.missilecat&hl=ko",
-      "developer": "CATBROS"
     },
     {
       "id": "com.hykick.soularcher",
@@ -111,12 +105,6 @@
       "developer": "Mafgames"
     },
     {
-      "id": "com.naddic.missilecat",
-      "title": "미사일 냥: 빵야빵야 스쿼드",
-      "url": "https://play.google.com/store/apps/details?id=com.naddic.missilecat&hl=ko",
-      "developer": "Mafgames"
-    },
-    {
       "id": "com.neptune.windtrace",
       "title": "바람의흔적",
       "url": "https://play.google.com/store/apps/details?id=com.neptune.windtrace&hl=ko",
@@ -141,16 +129,22 @@
       "developer": "Purplecow games"
     },
     {
+      "id": "com.puzztime.coloring.games",
+      "title": "숫자 색칠하기: 힐링 컬러링",
+      "url": "https://play.google.com/store/apps/details?id=com.puzztime.coloring.games&hl=ko",
+      "developer": "Puzztime!"
+    },
+    {
+      "id": "com.rawhand.ghostworld",
+      "title": "엑소시스트 키우기 : 고스트 군단 RPG",
+      "url": "https://play.google.com/store/apps/details?id=com.rawhand.ghostworld&hl=ko",
+      "developer": "Rawhand Games"
+    },
+    {
       "id": "com.smilegate.deadaccount.stove.google",
       "title": "데드 어카운트 : 두 개의 푸른 불꽃",
       "url": "https://play.google.com/store/apps/details?id=com.smilegate.deadaccount.stove.google&hl=ko",
       "developer": "Smilegate, Inc."
-    },
-    {
-      "id": "com.snapbreak.cauldron",
-      "title": "Cauldron: The Minigame RPG",
-      "url": "https://play.google.com/store/apps/details?id=com.snapbreak.cauldron&hl=ko",
-      "developer": "Snapbreak"
     },
     {
       "id": "com.superbox.aos.clearblocks",
@@ -177,6 +171,12 @@
       "developer": "V2R"
     },
     {
+      "id": "com.vantargames.ruf9.gp",
+      "title": "Предел Миров: Новая Эра",
+      "url": "https://play.google.com/store/apps/details?id=com.vantargames.ruf9.gp&hl=ko",
+      "developer": "Vantar Games"
+    },
+    {
       "id": "com.wemadeconnect.aos.valkyrie",
       "title": "라스트 발키리",
       "url": "https://play.google.com/store/apps/details?id=com.wemadeconnect.aos.valkyrie&hl=ko",
@@ -195,16 +195,22 @@
       "developer": "WK Company"
     },
     {
+      "id": "com.xlegion.hkp.gp",
+      "title": "X-Legion",
+      "url": "https://play.google.com/store/apps/details?id=com.xlegion.hkp.gp&hl=ko",
+      "developer": "Happy Play Group"
+    },
+    {
+      "id": "de.BRG.OKU",
+      "title": "OKU",
+      "url": "https://play.google.com/store/apps/details?id=de.BRG.OKU&hl=ko",
+      "developer": "ByteRockers' Games"
+    },
+    {
       "id": "jp.co.imagineer.medabotss",
       "title": "Medabots S",
       "url": "https://play.google.com/store/apps/details?id=jp.co.imagineer.medabotss&hl=ko",
       "developer": "Imagineer Co.,Ltd."
-    },
-    {
-      "id": "studio.pokapoka.idle",
-      "title": "포카포카 : 방치형 키우기 RPG",
-      "url": "https://play.google.com/store/apps/details?id=studio.pokapoka.idle&hl=ko",
-      "developer": "gameberry studio"
     }
   ]
 }
