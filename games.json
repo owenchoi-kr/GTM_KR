@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T23:59:29.489357",
+  "updated_at": "2026-12-21T00:36:52.860464",
   "count": 35,
   "games": [
     {
@@ -19,12 +19,6 @@
       "title": "마이리틀호텔",
       "url": "https://play.google.com/store/apps/details?id=com.brazle.mylittlehotel&hl=ko",
       "developer": "Brazle"
-    },
-    {
-      "id": "com.bytro.warhammer40ksupremacy",
-      "title": "Supremacy: Warhammer 40,000",
-      "url": "https://play.google.com/store/apps/details?id=com.bytro.warhammer40ksupremacy&hl=ko",
-      "developer": "Stillfront Supremacy GmbH"
     },
     {
       "id": "com.cle.catmergetown",
@@ -109,6 +103,12 @@
       "title": "바람의흔적",
       "url": "https://play.google.com/store/apps/details?id=com.neptune.windtrace&hl=ko",
       "developer": "Neptune Corp."
+    },
+    {
+      "id": "com.netease.anantana",
+      "title": "무한대",
+      "url": "https://play.google.com/store/apps/details?id=com.netease.anantana&hl=ko",
+      "developer": "Netease Games Global"
     },
     {
       "id": "com.ngu.games.samgukjirpg",
