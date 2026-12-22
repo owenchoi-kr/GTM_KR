@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T00:36:52.860464",
+  "updated_at": "2026-12-22T02:50:09.701019",
   "count": 35,
   "games": [
     {
@@ -190,13 +190,13 @@
     },
     {
       "id": "com.wk.mergeshot",
-      "title": "Paradise Bar: Merge Shot",
+      "title": "파라다이스 바: 머지 샷",
       "url": "https://play.google.com/store/apps/details?id=com.wk.mergeshot&hl=ko",
       "developer": "WK Company"
     },
     {
       "id": "com.xlegion.hkp.gp",
-      "title": "X-Legion",
+      "title": "X-Legion: Idle RPG",
       "url": "https://play.google.com/store/apps/details?id=com.xlegion.hkp.gp&hl=ko",
       "developer": "Happy Play Group"
     },

@@ -1,5 +1,16 @@
 {
-  "updated_at": "2026-12-21T00:36:52.860920",
-  "count": 0,
-  "games": []
+  "updated_at": "2026-12-22T02:50:09.701806",
+  "count": 2,
+  "games": [
+    {
+      "id": "iV5FnD",
+      "title": "그랜드체이스",
+      "url": "https://game.kakao.com/ar/iV5FnD?rtc=atb_K-GAM02X0111"
+    },
+    {
+      "id": "yKOBGf",
+      "title": "로스트 소드",
+      "url": "https://game.kakao.com/ar/yKOBGf?rtc=atb_K-GAM02X0111"
+    }
+  ]
 }

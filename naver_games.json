@@ -1,33 +1,19 @@
 {
-  "updated_at": "2026-12-21T00:36:52.860998",
-  "count": 22,
+  "updated_at": "2026-12-22T02:50:09.702218",
+  "count": 20,
   "games": [
     {
-      "id": "GM_NCR_026038",
-      "title": "도토리 원정대",
-      "url": "https://game.naver.com/Acorn_Expedition",
-      "release_date": "2026-11-30 ~ 2026-12-21 사전예약",
+      "id": "GM_NCR_025903",
+      "title": "언니네 산지부엌",
+      "url": "https://game.naver.com/Fresh_off_the_Sea_The_Kitchen",
+      "release_date": "2026-12-08 ~ 2026-12-22 사전예약",
       "platform": "Android,iOS"
     },
     {
       "id": "GM_NCR_025863",
       "title": "프리즈본 키우기 : 방치형 얼음땡 RPG",
       "url": "https://game.naver.com/freezeborne",
-      "release_date": "2026-11-12 ~  사전예약",
-      "platform": "Android,iOS"
-    },
-    {
-      "id": "GM_NCR_026111",
-      "title": "랜덤가든",
-      "url": "https://game.naver.com/randomgarden",
-      "release_date": "2026-12-17 ~ 2026-12-21 사전예약",
-      "platform": "Android,iOS"
-    },
-    {
-      "id": "GM_NCR_025903",
-      "title": "언니네 산지부엌",
-      "url": "https://game.naver.com/Fresh_off_the_Sea_The_Kitchen",
-      "release_date": "2026-12-08 ~ 2026-12-22 사전예약",
+      "release_date": "2026-11-12 ~ 2026-12-22 사전예약",
       "platform": "Android,iOS"
     },
     {
