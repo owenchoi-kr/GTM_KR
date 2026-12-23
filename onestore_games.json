@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T02:50:09.701973",
+  "updated_at": "2026-12-23T01:35:34.155559",
   "count": 24,
   "games": [
     {
@@ -7,6 +7,12 @@
       "title": "네버엔딩 가디언",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001009650",
       "developer": "JWESTERN GAMES (HONG KONG) NETWORK TECHNOLOGY CO.,"
+    },
+    {
+      "id": "0001009662",
+      "title": "라이징 삼국지",
+      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001009662",
+      "developer": "(주)게임에이드"
     },
     {
       "id": "0001014112",
@@ -132,11 +138,6 @@
       "id": "0001012251",
       "title": "라스트 세이프 존",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001012251"
-    },
-    {
-      "id": "0001011466",
-      "title": "빅가이 키우기",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001011466"
     }
   ]
 }
