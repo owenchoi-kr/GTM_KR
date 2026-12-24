@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T01:35:34.155559",
-  "count": 24,
+  "updated_at": "2026-12-24T01:42:40.303084",
+  "count": 22,
   "games": [
     {
       "id": "0001009650",
@@ -33,16 +33,16 @@
       "developer": "oddpair"
     },
     {
+      "id": "0001012055",
+      "title": "미스트 서바이버",
+      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001012055",
+      "developer": "Light Realm Games"
+    },
+    {
       "id": "0001014859",
       "title": "픽셀 듀오 키우기: 방치형 RPG",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001014859",
       "developer": "PurpleCow Games"
-    },
-    {
-      "id": "0001012859",
-      "title": "다크엠블럼",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001012859",
-      "developer": "스타붐게임즈"
     },
     {
       "id": "0001010093",
@@ -63,12 +63,6 @@
       "developer": "NGU Studio"
     },
     {
-      "id": "0001006296",
-      "title": "삼국의 노예들",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001006296",
-      "developer": "SUPERNEWT"
-    },
-    {
       "id": "0001013683",
       "title": "무황: 정통무협방치형RPG",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001013683",
@@ -87,12 +81,6 @@
       "developer": "SUPERBOX"
     },
     {
-      "id": "0001011549",
-      "title": "천마: 복수자들",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001011549",
-      "developer": "RAYS NETWORK TECHNOLOGY LIMITED"
-    },
-    {
       "id": "0001010482",
       "title": "라스트 아크: S",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001010482",
@@ -105,19 +93,14 @@
       "developer": "Rawhand Games"
     },
     {
+      "id": "0001012859",
+      "title": "다크엠블럼",
+      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001012859"
+    },
+    {
       "id": "0001014185",
       "title": "행성파괴 냥냐냥: 머지 서바이버",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001014185"
-    },
-    {
-      "id": "0001013533",
-      "title": "도깨비 소환: 첫눈의 서약",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001013533"
-    },
-    {
-      "id": "0001006000",
-      "title": "언데드 워: 쫄병팡팡",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001006000"
     },
     {
       "id": "0001008664",
@@ -125,9 +108,9 @@
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001008664"
     },
     {
-      "id": "0001011055",
-      "title": "아주르 오스",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001011055"
+      "id": "0001006296",
+      "title": "삼국의 노예들",
+      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001006296"
     },
     {
       "id": "0001007177",
@@ -138,6 +121,11 @@
       "id": "0001012251",
       "title": "라스트 세이프 존",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001012251"
+    },
+    {
+      "id": "0001011549",
+      "title": "천마: 복수자들",
+      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001011549"
     }
   ]
 }

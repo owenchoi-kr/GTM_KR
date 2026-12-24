@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T01:35:34.154511",
-  "count": 35,
+  "updated_at": "2026-12-24T01:42:40.302049",
+  "count": 41,
   "games": [
     {
       "id": "com.Deliciousgames.TidyPuzzle",
@@ -15,10 +15,28 @@
       "developer": "TownSoftJP"
     },
     {
+      "id": "com.bandainamcoent.gundamblitzorder_ww",
+      "title": "건담 블리츠 오더",
+      "url": "https://play.google.com/store/apps/details?id=com.bandainamcoent.gundamblitzorder_ww&hl=ko",
+      "developer": "Bandai Namco Entertainment Inc."
+    },
+    {
+      "id": "com.bigcool.survival.zombieshooter",
+      "title": "좀비 슈터: 오프라인 3D 로그라이크 액션",
+      "url": "https://play.google.com/store/apps/details?id=com.bigcool.survival.zombieshooter&hl=ko",
+      "developer": "Bigcool Limited"
+    },
+    {
       "id": "com.brazle.mylittlehotel",
       "title": "마이리틀호텔",
       "url": "https://play.google.com/store/apps/details?id=com.brazle.mylittlehotel&hl=ko",
       "developer": "Brazle"
+    },
+    {
+      "id": "com.cagen.gp",
+      "title": "Castle Go!",
+      "url": "https://play.google.com/store/apps/details?id=com.cagen.gp&hl=ko",
+      "developer": "ZENGO TECHNOLOGY LIMITED"
     },
     {
       "id": "com.cle.catmergetown",
@@ -45,10 +63,22 @@
       "developer": "Com2uS Holdings"
     },
     {
+      "id": "com.crevasse.stickysnap",
+      "title": "Sticky Snap!",
+      "url": "https://play.google.com/store/apps/details?id=com.crevasse.stickysnap&hl=ko",
+      "developer": "Tepes Ovidiu"
+    },
+    {
       "id": "com.fplmfx.google",
       "title": "Heretic Taoist",
       "url": "https://play.google.com/store/apps/details?id=com.fplmfx.google&hl=ko",
       "developer": "Bethlehem Studio"
+    },
+    {
+      "id": "com.funtaptic.craftcraft",
+      "title": "CraftCraft: 판타지 상인",
+      "url": "https://play.google.com/store/apps/details?id=com.funtaptic.craftcraft&hl=ko",
+      "developer": "Funtaptic"
     },
     {
       "id": "com.hykick.catark",
@@ -75,6 +105,12 @@
       "developer": "LUNOSOFT INC"
     },
     {
+      "id": "com.mfpsgame.us",
+      "title": "Maritime Fleet：Pirate Storm",
+      "url": "https://play.google.com/store/apps/details?id=com.mfpsgame.us&hl=ko",
+      "developer": "Oasis Great Beauty Company Limited"
+    },
+    {
       "id": "com.mobirix.extfcube",
       "title": "우주대전쟁 : 로그라이크 디펜스",
       "url": "https://play.google.com/store/apps/details?id=com.mobirix.extfcube&hl=ko",
@@ -99,16 +135,16 @@
       "developer": "Mafgames"
     },
     {
+      "id": "com.naddic.missilecat",
+      "title": "미사일 냥: 빵야빵야 스쿼드",
+      "url": "https://play.google.com/store/apps/details?id=com.naddic.missilecat&hl=ko",
+      "developer": "Mafgames"
+    },
+    {
       "id": "com.neptune.windtrace",
       "title": "바람의흔적",
       "url": "https://play.google.com/store/apps/details?id=com.neptune.windtrace&hl=ko",
       "developer": "Neptune Corp."
-    },
-    {
-      "id": "com.netease.anantana",
-      "title": "무한대",
-      "url": "https://play.google.com/store/apps/details?id=com.netease.anantana&hl=ko",
-      "developer": "Netease Games Global"
     },
     {
       "id": "com.ngu.games.samgukjirpg",
@@ -129,12 +165,6 @@
       "developer": "Purplecow games"
     },
     {
-      "id": "com.puzztime.coloring.games",
-      "title": "숫자 색칠하기: 힐링 컬러링",
-      "url": "https://play.google.com/store/apps/details?id=com.puzztime.coloring.games&hl=ko",
-      "developer": "Puzztime!"
-    },
-    {
       "id": "com.rawhand.ghostworld",
       "title": "엑소시스트 키우기 : 고스트 군단 RPG",
       "url": "https://play.google.com/store/apps/details?id=com.rawhand.ghostworld&hl=ko",
@@ -147,16 +177,22 @@
       "developer": "Smilegate, Inc."
     },
     {
+      "id": "com.snapbreak.cauldron",
+      "title": "Cauldron: The Minigame RPG",
+      "url": "https://play.google.com/store/apps/details?id=com.snapbreak.cauldron&hl=ko",
+      "developer": "Snapbreak"
+    },
+    {
       "id": "com.superbox.aos.clearblocks",
       "title": "캣 블록 슬라이드 : 옮기냥?",
       "url": "https://play.google.com/store/apps/details?id=com.superbox.aos.clearblocks&hl=ko",
       "developer": "SUPERBOX Inc"
     },
     {
-      "id": "com.superpixel.catkeycappaint",
-      "title": "고양이 키캡 페인트",
-      "url": "https://play.google.com/store/apps/details?id=com.superpixel.catkeycappaint&hl=ko",
-      "developer": "SUPERBOX Inc"
+      "id": "com.supernova.kjus.gp",
+      "title": "Isle Defend: Clash & Zzz",
+      "url": "https://play.google.com/store/apps/details?id=com.supernova.kjus.gp&hl=ko",
+      "developer": "SuperNova Game"
     },
     {
       "id": "com.superpixel.player.idle",
@@ -183,12 +219,6 @@
       "developer": "nitrox"
     },
     {
-      "id": "com.wk.dfs",
-      "title": "디펜스 서비스",
-      "url": "https://play.google.com/store/apps/details?id=com.wk.dfs&hl=ko",
-      "developer": "WK Company"
-    },
-    {
       "id": "com.wk.mergeshot",
       "title": "파라다이스 바: 머지 샷",
       "url": "https://play.google.com/store/apps/details?id=com.wk.mergeshot&hl=ko",
@@ -201,16 +231,22 @@
       "developer": "Happy Play Group"
     },
     {
-      "id": "de.BRG.OKU",
-      "title": "OKU",
-      "url": "https://play.google.com/store/apps/details?id=de.BRG.OKU&hl=ko",
-      "developer": "ByteRockers' Games"
-    },
-    {
       "id": "jp.co.imagineer.medabotss",
       "title": "Medabots S",
       "url": "https://play.google.com/store/apps/details?id=jp.co.imagineer.medabotss&hl=ko",
       "developer": "Imagineer Co.,Ltd."
+    },
+    {
+      "id": "jp.co.imagineer.sanxuniverse.mergepuzzle",
+      "title": "San-X Cozy Craft: Merge Puzzle",
+      "url": "https://play.google.com/store/apps/details?id=jp.co.imagineer.sanxuniverse.mergepuzzle&hl=ko",
+      "developer": "Imagineer Co.,Ltd."
+    },
+    {
+      "id": "studio.pokapoka.idle",
+      "title": "포카포카 : 방치형 키우기 RPG",
+      "url": "https://play.google.com/store/apps/details?id=studio.pokapoka.idle&hl=ko",
+      "developer": "gameberry studio"
     }
   ]
 }
