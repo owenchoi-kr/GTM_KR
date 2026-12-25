@@ -1,14 +1,7 @@
 {
-  "updated_at": "2026-12-24T01:42:40.303328",
+  "updated_at": "2026-12-25T01:33:32.349719",
   "count": 18,
   "games": [
-    {
-      "id": "GM_NCR_024450",
-      "title": "천마: 복수자들",
-      "url": "https://game.naver.com/Deva_Mara",
-      "release_date": "2026-11-13 ~ 2026-12-24 사전예약",
-      "platform": "Android,iOS,PC"
-    },
     {
       "id": "GM_NCR_026441",
       "title": "정복자의 탑 : 궁수키우기",
@@ -56,6 +49,13 @@
       "title": "네오 가디스: 여신의 속삭임",
       "url": "https://game.naver.com/Neo_Goddess_Whispers_of_Goddess",
       "release_date": "2026-12-14 ~  사전예약",
+      "platform": "Android,iOS,OneStore"
+    },
+    {
+      "id": "GM_NCR_026355",
+      "title": "영웅문 외전",
+      "url": "https://game.naver.com/Tales_of_the_Hero_Clan",
+      "release_date": "2026-12-25 ~  사전예약",
       "platform": "Android,iOS,OneStore"
     },
     {

@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T01:42:40.303084",
-  "count": 22,
+  "updated_at": "2026-12-25T01:33:32.349466",
+  "count": 23,
   "games": [
     {
       "id": "0001009650",
@@ -15,16 +15,40 @@
       "developer": "(주)게임에이드"
     },
     {
+      "id": "0001015169",
+      "title": "스카이 어비스(15)",
+      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001015169",
+      "developer": "Tenfool"
+    },
+    {
       "id": "0001014112",
       "title": " 폴른 어벤저 V",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001014112",
       "developer": "GM 게임"
     },
     {
+      "id": "0001011696",
+      "title": "캐슬 히어로: 티라루이나",
+      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001011696",
+      "developer": "Theplayplus"
+    },
+    {
       "id": "0001012941",
       "title": "욕망의 소녀들: REBORN",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001012941",
       "developer": "Theplayplus"
+    },
+    {
+      "id": "0001011264",
+      "title": "환상수트레이너: 수집 육성 팀배틀",
+      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001011264",
+      "developer": "Durian Studio Co Limited"
+    },
+    {
+      "id": "0001014524",
+      "title": "메카소녀 키우기 : 방치형 RPG",
+      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001014524",
+      "developer": "SUPERUP.Inc"
     },
     {
       "id": "0001015035",
@@ -103,24 +127,9 @@
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001014185"
     },
     {
-      "id": "0001008664",
-      "title": "삼국지 신마전",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001008664"
-    },
-    {
       "id": "0001006296",
       "title": "삼국의 노예들",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001006296"
-    },
-    {
-      "id": "0001007177",
-      "title": "은밀한 0교시",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001007177"
-    },
-    {
-      "id": "0001012251",
-      "title": "라스트 세이프 존",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001012251"
     },
     {
       "id": "0001011549",
