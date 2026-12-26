@@ -1,12 +1,18 @@
 {
-  "updated_at": "2026-12-25T01:33:32.348242",
-  "count": 36,
+  "updated_at": "2026-12-26T01:31:07.558614",
+  "count": 41,
   "games": [
     {
       "id": "com.Deliciousgames.TidyPuzzle",
       "title": "쓱맞춰 : 사물 브레인 퍼즐",
       "url": "https://play.google.com/store/apps/details?id=com.Deliciousgames.TidyPuzzle&hl=ko",
       "developer": "Delicious Games Co., Ltd."
+    },
+    {
+      "id": "com.bandainamcoent.gundamblitzorder_ww",
+      "title": "건담 블리츠 오더",
+      "url": "https://play.google.com/store/apps/details?id=com.bandainamcoent.gundamblitzorder_ww&hl=ko",
+      "developer": "Bandai Namco Entertainment Inc."
     },
     {
       "id": "com.bigcool.survival.zombieshooter",
@@ -135,6 +141,12 @@
       "developer": "Neptune Corp."
     },
     {
+      "id": "com.netmarble.arthdal",
+      "title": "아스달 연대기",
+      "url": "https://play.google.com/store/apps/details?id=com.netmarble.arthdal&hl=ko",
+      "developer": "Netmarble"
+    },
+    {
       "id": "com.ngu.games.samgukjirpg",
       "title": "조자룡 키우기 : 삼국지 방치형 RPG",
       "url": "https://play.google.com/store/apps/details?id=com.ngu.games.samgukjirpg&hl=ko",
@@ -171,6 +183,12 @@
       "developer": "Smilegate, Inc."
     },
     {
+      "id": "com.snapbreak.cauldron",
+      "title": "Cauldron: The Minigame RPG",
+      "url": "https://play.google.com/store/apps/details?id=com.snapbreak.cauldron&hl=ko",
+      "developer": "Snapbreak"
+    },
+    {
       "id": "com.superbox.aos.clearblocks",
       "title": "캣 블록 슬라이드 : 옮기냥?",
       "url": "https://play.google.com/store/apps/details?id=com.superbox.aos.clearblocks&hl=ko",
@@ -189,10 +207,22 @@
       "developer": "SUPERBOX Inc"
     },
     {
+      "id": "com.vantargames.ruf9.gp",
+      "title": "Предел Миров: Новая Эра",
+      "url": "https://play.google.com/store/apps/details?id=com.vantargames.ruf9.gp&hl=ko",
+      "developer": "Vantar Games"
+    },
+    {
       "id": "com.wemadeconnect.aos.valkyrie",
       "title": "라스트 발키리",
       "url": "https://play.google.com/store/apps/details?id=com.wemadeconnect.aos.valkyrie&hl=ko",
       "developer": "nitrox"
+    },
+    {
+      "id": "com.wk.mergeshot",
+      "title": "파라다이스 바: 머지 샷",
+      "url": "https://play.google.com/store/apps/details?id=com.wk.mergeshot&hl=ko",
+      "developer": "WK Company"
     },
     {
       "id": "com.xlegion.hkp.gp",

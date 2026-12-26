@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T01:33:32.349719",
-  "count": 18,
+  "updated_at": "2026-12-26T01:31:07.559414",
+  "count": 19,
   "games": [
     {
       "id": "GM_NCR_026441",
@@ -64,6 +64,13 @@
       "url": "https://game.naver.com/Seondo_M",
       "release_date": "2026-12-08 ~ 2027-01-15 사전예약",
       "platform": "Android,iOS,OneStore"
+    },
+    {
+      "id": "GM_NCR_026024",
+      "title": "삼국지: 난세격전",
+      "url": "https://game.naver.com/Samgukwar2027",
+      "release_date": "2026-12-25 ~  사전예약",
+      "platform": "Android,iOS"
     },
     {
       "id": "GM_NCR_026199",
