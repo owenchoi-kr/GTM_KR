@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T01:31:07.559414",
-  "count": 19,
+  "updated_at": "2026-12-27T01:01:38.482946",
+  "count": 20,
   "games": [
     {
       "id": "GM_NCR_026441",
@@ -22,6 +22,13 @@
       "url": "https://game.naver.com/INFINITE_Awakening",
       "release_date": "2026-10-16 ~  사전예약",
       "platform": "Android,iOS,OneStore,PC"
+    },
+    {
+      "id": "GM_NCR_026483",
+      "title": "뚝딱제작단",
+      "url": "https://game.naver.com/tuktakmercs",
+      "release_date": "2026-12-26 ~ 2027-01-04 사전예약",
+      "platform": "Android,iOS,OneStore"
     },
     {
       "id": "GM_NCR_024857",
