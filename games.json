@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T01:01:38.481826",
-  "count": 41,
+  "updated_at": "2026-12-28T01:31:20.907585",
+  "count": 40,
   "games": [
     {
       "id": "com.Deliciousgames.TidyPuzzle",
@@ -139,12 +139,6 @@
       "title": "바람의흔적",
       "url": "https://play.google.com/store/apps/details?id=com.neptune.windtrace&hl=ko",
       "developer": "Neptune Corp."
-    },
-    {
-      "id": "com.netmarble.arthdal",
-      "title": "아스달 연대기",
-      "url": "https://play.google.com/store/apps/details?id=com.netmarble.arthdal&hl=ko",
-      "developer": "Netmarble"
     },
     {
       "id": "com.ngu.games.samgukjirpg",
