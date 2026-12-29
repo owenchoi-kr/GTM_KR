@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-28T01:31:20.908085",
-  "count": 1,
+  "updated_at": "2026-12-29T03:54:50.322518",
+  "count": 2,
   "games": [
+    {
+      "id": "1011",
+      "title": "오딘Q: 발키리스콜",
+      "url": "https://pick.inven.co.kr/campaign/1011/ODINQ",
+      "release_date": "1월 26일 출시 예정",
+      "reward": "[2000이니, 100베니]다양한 보상 증정",
+      "developer": "카카오게임즈"
+    },
     {
       "id": "1010",
       "title": "네버엔딩 가디언",
