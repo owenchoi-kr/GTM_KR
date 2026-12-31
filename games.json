@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T02:04:49.882438",
-  "count": 40,
+  "updated_at": "2026-12-31T01:51:35.104489",
+  "count": 37,
   "games": [
     {
       "id": "com.Deliciousgames.TidyPuzzle",
@@ -51,12 +51,6 @@
       "developer": "Tepes Ovidiu"
     },
     {
-      "id": "com.doghowl.SuperBattleGolf",
-      "title": "Super Battle Golf",
-      "url": "https://play.google.com/store/apps/details?id=com.doghowl.SuperBattleGolf&hl=ko",
-      "developer": "Doghowl Games Ltd"
-    },
-    {
       "id": "com.fplmfx.google",
       "title": "Heretic Taoist",
       "url": "https://play.google.com/store/apps/details?id=com.fplmfx.google&hl=ko",
@@ -67,12 +61,6 @@
       "title": "CraftCraft: 판타지 상인",
       "url": "https://play.google.com/store/apps/details?id=com.funtaptic.craftcraft&hl=ko",
       "developer": "Funtaptic"
-    },
-    {
-      "id": "com.hykick.catark",
-      "title": "캣아크",
-      "url": "https://play.google.com/store/apps/details?id=com.hykick.catark&hl=ko",
-      "developer": "HYKICK"
     },
     {
       "id": "com.hykick.missilecat",
@@ -139,12 +127,6 @@
       "title": "무한대",
       "url": "https://play.google.com/store/apps/details?id=com.netease.anantana&hl=ko",
       "developer": "Netease Games Global"
-    },
-    {
-      "id": "com.netmarble.arthdal",
-      "title": "아스달 연대기",
-      "url": "https://play.google.com/store/apps/details?id=com.netmarble.arthdal&hl=ko",
-      "developer": "Netmarble"
     },
     {
       "id": "com.ngu.games.samgukjirpg",

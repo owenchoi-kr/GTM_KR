@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T02:04:49.883975",
-  "count": 23,
+  "updated_at": "2026-12-31T01:51:35.105494",
+  "count": 20,
   "games": [
     {
       "id": "0001014529",
@@ -13,12 +13,6 @@
       "title": "라이징 삼국지",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001009662",
       "developer": "(주)게임에이드"
-    },
-    {
-      "id": "0001015169",
-      "title": "스카이 어비스(15)",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001015169",
-      "developer": "Tenfool"
     },
     {
       "id": "0001014112",
@@ -111,25 +105,14 @@
       "developer": "SUPERBOX"
     },
     {
+      "id": "0001015169",
+      "title": "스카이 어비스(15)",
+      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001015169"
+    },
+    {
       "id": "0001010482",
       "title": "라스트 아크: S",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001010482",
-      "developer": "GM 게임"
-    },
-    {
-      "id": "0001012859",
-      "title": "다크엠블럼",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001012859"
-    },
-    {
-      "id": "0001006296",
-      "title": "삼국의 노예들",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001006296"
-    },
-    {
-      "id": "0001011549",
-      "title": "천마: 복수자들",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001011549"
+      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001010482"
     },
     {
       "id": "0001010495",

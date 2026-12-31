@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T02:04:49.884558",
-  "count": 21,
+  "updated_at": "2026-12-31T01:51:35.105769",
+  "count": 22,
   "games": [
     {
       "id": "GM_NCR_026441",
@@ -64,6 +64,13 @@
       "url": "https://game.naver.com/Tales_of_the_Hero_Clan",
       "release_date": "2026-12-25 ~  사전예약",
       "platform": "Android,iOS,OneStore"
+    },
+    {
+      "id": "GM_NCR_026542",
+      "title": "은하열차 키우기",
+      "url": "https://game.naver.com/galaxyexpress",
+      "release_date": "2026-12-30 ~ 2027-01-14 사전예약",
+      "platform": "Android,iOS"
     },
     {
       "id": "GM_NCR_024577",
