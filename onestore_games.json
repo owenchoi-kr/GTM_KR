@@ -1,12 +1,18 @@
 {
-  "updated_at": "2026-12-31T01:51:35.105494",
-  "count": 20,
+  "updated_at": "2027-01-01T02:01:44.879099",
+  "count": 21,
   "games": [
     {
       "id": "0001014529",
       "title": "아바돈: 영원한 밤의 지배자",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001014529",
       "developer": "GM 게임"
+    },
+    {
+      "id": "0001015555",
+      "title": "전설닌자 우루르",
+      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001015555",
+      "developer": "에떼소프트"
     },
     {
       "id": "0001009662",
@@ -24,12 +30,6 @@
       "id": "0001011696",
       "title": "캐슬 히어로: 티라루이나",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001011696",
-      "developer": "Theplayplus"
-    },
-    {
-      "id": "0001012941",
-      "title": "욕망의 소녀들: REBORN",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001012941",
       "developer": "Theplayplus"
     },
     {
@@ -105,20 +105,25 @@
       "developer": "SUPERBOX"
     },
     {
+      "id": "0001010495",
+      "title": "엑소시스트 키우기 : 고스트 군단 RPG",
+      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001010495",
+      "developer": "Rawhand Games"
+    },
+    {
       "id": "0001015169",
       "title": "스카이 어비스(15)",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001015169"
     },
     {
+      "id": "0001012941",
+      "title": "욕망의 소녀들: REBORN",
+      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001012941"
+    },
+    {
       "id": "0001010482",
       "title": "라스트 아크: S",
       "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001010482"
-    },
-    {
-      "id": "0001010495",
-      "title": "엑소시스트 키우기 : 고스트 군단 RPG",
-      "url": "https://m.onestore.co.kr/v2/ko-kr/event/preregistrations/0001010495",
-      "developer": "Rawhand Games"
     }
   ]
 }
